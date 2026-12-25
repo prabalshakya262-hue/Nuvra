@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuvra Features & Architecture - Sovereign Financial Security</title>
+  <meta name="description" content="Explore Nuvra's zero-knowledge security architecture, double-entry ledger engine, multi-asset portfolio tracking, local Wi-Fi sync, and client-side encrypted backup.">
+  <meta name="author" content="Prabal Shakya">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#09090b">
+  <link rel="canonical" href="https://nuvra.pages.dev/features.html">
+
+  <!-- Open Graph / Facebook / LinkedIn -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nuvra.pages.dev/features.html">
+  <meta property="og:site_name" content="Nuvra">
+  <meta property="og:title" content="Nuvra Features & Architecture - Sovereign Financial Security">
+  <meta property="og:description" content="Explore Nuvra's zero-knowledge security architecture, double-entry ledger engine, multi-asset portfolio tracking, local Wi-Fi sync, and client-side encrypted backup.">
+  <meta property="og:image" content="https://nuvra.pages.dev/assets/og-preview.png?v=4">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Nuvra - Sovereign Wealth Vault for Windows and Android">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://nuvra.pages.dev/features.html">
+  <meta name="twitter:title" content="Nuvra Features & Architecture - Sovereign Financial Security">
+  <meta name="twitter:description" content="Explore Nuvra's zero-knowledge security architecture, double-entry ledger engine, multi-asset portfolio tracking, local Wi-Fi sync, and client-side encrypted backup.">
+  <meta name="twitter:image" content="https://nuvra.pages.dev/assets/og-preview.png?v=4">
+
+  <!-- Complete Favicon Icons -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=4">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png?v=4">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png?v=4">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png?v=4">
+  <link rel="shortcut icon" href="assets/favicon.ico?v=4">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <div class="ambient-glow"></div>
+  <!-- Navigation Header -->
+  <header class="navbar" role="banner">
+    <div class="container nav-container">
+      <a href="index.html" class="brand" aria-label="Nuvra Homepage">
+        <picture>
+          <source srcset="assets/logo.webp?v=4" type="image/webp">
+          <img src="assets/logo.png?v=4" alt="Nuvra Vault Logo" class="brand-logo" width="36" height="36">
+        </picture>
+        <div class="brand-text">
+          <span class="brand-title">NUVRA</span>
+          <span class="brand-subtitle">OFFLINE VAULT</span>
+        </div>
+      </a>
+      <ul class="nav-links" role="navigation" aria-label="Main navigation">
+        <li><a href="index.html" class="nav-link ">Home</a></li>
+        <li><a href="download.html" class="nav-link ">Downloads</a></li>
+        <li><a href="features.html" class="nav-link active">Features</a></li>
+        <li><a href="preview.html" class="nav-link ">UI Preview</a></li>
+        <li><a href="guide.html" class="nav-link ">Installation</a></li>
+        <li><a href="release-notes.html" class="nav-link ">Release Notes</a></li>
+      </ul>
+      <a href="download.html" class="nav-cta" id="navCta">Download Free</a>
+      <button class="mobile-nav-toggle" id="mobileNavToggle" onclick="toggleMobileNav()" aria-label="Toggle Navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav-drawer" id="mobileNavDrawer" role="navigation" aria-label="Mobile navigation">
+    <a href="index.html" class="mobile-nav-item " onclick="closeMobileNav()">Home</a>
+    <a href="download.html" class="mobile-nav-item " onclick="closeMobileNav()">Downloads</a>
+    <a href="features.html" class="mobile-nav-item active" onclick="closeMobileNav()">Features &amp; Security</a>
+    <a href="preview.html" class="mobile-nav-item " onclick="closeMobileNav()">UI Preview &amp; Video</a>
+    <a href="guide.html" class="mobile-nav-item " onclick="closeMobileNav()">Installation Guide</a>
+    <a href="release-notes.html" class="mobile-nav-item " onclick="closeMobileNav()">Release Notes</a>
+    <a href="privacy.html" class="mobile-nav-item " onclick="closeMobileNav()">Privacy Policy</a>
+    <a href="terms.html" class="mobile-nav-item " onclick="closeMobileNav()">Terms of Service</a>
+    <a href="charter.html" class="mobile-nav-item " onclick="closeMobileNav()">Compliance Charter</a>
+    <a href="download.html" class="btn-hero-primary" style="margin-top: 8px; width: 100%; justify-content: center; font-size: 0.95rem; padding: 12px 20px;" onclick="closeMobileNav()">Download Free v1.2.0</a>
+  </div>
+  <main id="main">
+  <!-- Subpage Header -->
+  <section class="page-header">
+    <div class="container">
+      <div class="page-badge">100% PRIVATE • ZERO PROPRIETARY TRACKING</div>
+      <h1 class="page-title">Engineered for Absolute Sovereignty</h1>
+      <p class="page-subtitle">Nuvra provides true mathematical privacy for your financial records. No corporate cloud servers, no marketing SDKs, and zero telemetry.</p>
+    </div>
+  </section>
+
+  <!-- Features Grid -->
+  <section class="features" style="padding-top: 10px;">
+    <div class="container">
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </div>
+          <h3 class="feature-title">AES-256-GCM Vault</h3>
+          <p class="feature-desc">All transaction histories, accounts, and balance ledgers are stored strictly on-device in an encrypted SQLite database using SQLCipher. Master encryption keys never leave your physical hardware.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon emerald">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+          </div>
+          <h3 class="feature-title">Direct Wi-Fi &amp; Encrypted Sync</h3>
+          <p class="feature-desc">Sync instantly between PC and mobile using Direct Local Wi-Fi (100% offline peer-to-peer over your local network), or enable optional Zero-Knowledge Cloud Sync with client-side AES-256-GCM encryption.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          </div>
+          <h3 class="feature-title">Bank-Grade PDF Statements</h3>
+          <p class="feature-desc">Generate, inspect, and export complete audit-ready financial statements with running balances, verified date ranges, and category breakdowns directly to your filesystem.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon emerald">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3 class="feature-title">Biometric Protection</h3>
+          <p class="feature-desc">Lock your finances behind Windows Hello or Android Fingerprint &amp; PIN Unlock for frictionless, instant security every time the app opens.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+          </div>
+          <h3 class="feature-title">3-Way Account Architecture</h3>
+          <p class="feature-desc">Organize finances mathematically into Liquid Assets, Savings &amp; Deposits, and Liabilities. Net Worth is computed precisely as (Assets + Savings) − Liabilities.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon emerald">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/></svg>
+          </div>
+          <h3 class="feature-title">Zero Ads &amp; Zero Trackers</h3>
+          <p class="feature-desc">No corporate paywalls, subscription nag screens, or background marketing beacons. Your financial journey remains strictly on your personal hardware.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <!-- Real Application Views Section -->
+  <section class="container" style="padding: 20px 20px 60px;">
+    <div class="section-header" style="text-align: center; margin-bottom: 36px;">
+      <div class="badge" style="margin-bottom: 12px; display: inline-flex;">
+        <span class="badge-dot"></span>
+        <span>PRODUCTION SCREENSHOTS</span>
+      </div>
+      <h2 class="section-title">Engineered for Daily Reliability</h2>
+      <p class="section-desc">Experience real desktop software built for clarity, speed, and absolute local privacy.</p>
+    </div>
+
+    <div class="grid-2" style="gap: 30px;">
+      <div class="feature-screenshot-card">
+        <picture>
+          <source srcset="assets/preview_ledger.webp" type="image/webp">
+          <img src="assets/preview_ledger.png" alt="Nuvra Transaction Ledger Screen" loading="lazy" decoding="async" width="1366" height="727">
+        </picture>
+        <div class="screenshot-caption">
+          <span style="font-weight: 700; color: #fff;">Transaction Ledger Engine</span>
+          <span class="screenshot-badge">Instant Filter &bull; Zero Delay</span>
+        </div>
+      </div>
+
+      <div class="feature-screenshot-card">
+        <picture>
+          <source srcset="assets/preview_portfolio.webp" type="image/webp">
+          <img src="assets/preview_portfolio.png" alt="Nuvra Portfolio and Vaults Screen" loading="lazy" decoding="async" width="1366" height="730">
+        </picture>
+        <div class="screenshot-caption">
+          <span style="font-weight: 700; color: #fff;">Portfolio &amp; Reserve Partitioning</span>
+          <span class="screenshot-badge" style="color: #38bdf8; background: rgba(56, 189, 248, 0.12); border-color: rgba(56, 189, 248, 0.25);">Asset Segregation</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Comparison Section -->
+  <section class="comparison-section" id="comparison">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Why Nuvra?</h2>
+        <p class="section-desc">Comparing traditional centralized finance apps with Nuvra's sovereign local vault architecture.</p>
+      </div>
+
+      <div class="comparison-grid">
+        <!-- Conventional Fintech Apps Card -->
+        <div class="comparison-card dimmed">
+          <span class="comparison-badge">Conventional Cloud Apps</span>
+          <h3 class="comparison-title">Centralized &amp; Monetized</h3>
+          <ul class="comparison-list">
+            <li class="comparison-row">
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="#ef4444"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.707 7.293a1 1 0 00-1.414 1.414L8.586 10l-1.293 1.293a1 1 0 101.414 1.414L10 11.414l1.293 1.293a1 1 0 001.414-1.414L11.414 10l1.293-1.293a1 1 0 00-1.414-1.414L10 8.586 8.707 7.293z" clip-rule="evenodd"/></svg>
+              <span><strong>Cloud Storage:</strong> All bank balances and personal ledger rows sit unencrypted on corporate remote databases.</span>
+            </li>
+            <li class="comparison-row">
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="#ef4444"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.707 7.293a1 1 0 00-1.414 1.414L8.586 10l-1.293 1.293a1 1 0 101.414 1.414L10 11.414l1.293 1.293a1 1 0 001.414-1.414L11.414 10l1.293-1.293a1 1 0 00-1.414-1.414L10 8.586 8.707 7.293z" clip-rule="evenodd"/></svg>
+              <span><strong>Identity Tracking:</strong> Mandatory phone number / email registration with marketing profile matching.</span>
+            </li>
+            <li class="comparison-row">
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="#ef4444"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.707 7.293a1 1 0 00-1.414 1.414L8.586 10l-1.293 1.293a1 1 0 101.414 1.414L10 11.414l1.293 1.293a1 1 0 001.414-1.414L11.414 10l1.293-1.293a1 1 0 00-1.414-1.414L10 8.586 8.707 7.293z" clip-rule="evenodd"/></svg>
+              <span><strong>Background Telemetry:</strong> Embedded marketing SDKs, analytics pings, and third-party advertising brokers.</span>
+            </li>
+            <li class="comparison-row">
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="#ef4444"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.707 7.293a1 1 0 00-1.414 1.414L8.586 10l-1.293 1.293a1 1 0 101.414 1.414L10 11.414l1.293 1.293a1 1 0 001.414-1.414L11.414 10l1.293-1.293a1 1 0 00-1.414-1.414L10 8.586 8.707 7.293z" clip-rule="evenodd"/></svg>
+              <span><strong>Cloud Dependency:</strong> Inoperable without active internet connection; subject to corporate server shutdowns.</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Nuvra Card -->
+        <div class="comparison-card highlight">
+          <span class="comparison-badge">Nuvra Architecture</span>
+          <h3 class="comparison-title">Bank-Grade Local Vault</h3>
+          <ul class="comparison-list">
+            <li class="comparison-row pos">
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="#10b981"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM14.707 8.707a1 1 0 00-1.414-1.414L9 11.586 7.707 10.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l5-5z" clip-rule="evenodd"/></svg>
+              <span><strong>100% On-Device SQLCipher:</strong> Your financial data is written strictly to local device storage under AES-256-GCM cipher encryption.</span>
+            </li>
+            <li class="comparison-row pos">
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="#10b981"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM14.707 8.707a1 1 0 00-1.414-1.414L9 11.586 7.707 10.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l5-5z" clip-rule="evenodd"/></svg>
+              <span><strong>Zero Registration:</strong> Launch the app and immediately start recording. No account creation, phone numbers, or passwords.</span>
+            </li>
+            <li class="comparison-row pos">
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="#10b981"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM14.707 8.707a1 1 0 00-1.414-1.414L9 11.586 7.707 10.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l5-5z" clip-rule="evenodd"/></svg>
+              <span><strong>Direct Wi-Fi P2P &amp; E2EE Cloud:</strong> Sync instantly between PC and phone over local Wi-Fi with zero cloud middleman, or optional zero-knowledge backup.</span>
+            </li>
+            <li class="comparison-row pos">
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="#10b981"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM14.707 8.707a1 1 0 00-1.414-1.414L9 11.586 7.707 10.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l5-5z" clip-rule="evenodd"/></svg>
+              <span><strong>Full Offline Autonomy:</strong> Never throttled, never offline-blocked. Your financial ledger operates perpetually on your hardware.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Specifications Table -->
+  <section class="container" style="padding: 40px 24px 60px;">
+    <div class="section-header" style="text-align: left; margin-bottom: 20px;">
+      <h2 class="section-title">Technical Specifications</h2>
+      <p class="section-desc">In-depth cryptographic, platform, and architectural specifications.</p>
+    </div>
+
+    <div class="specs-table-wrapper">
+      <table class="specs-data-table">
+        <thead>
+          <tr>
+            <th>Subsystem</th>
+            <th>Specification</th>
+            <th>Implementation Details</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Database Engine</strong></td>
+            <td>SQLite 3 + SQLCipher 4</td>
+            <td>Full-database 256-bit AES page encryption with HMAC-SHA512 verification.</td>
+          </tr>
+          <tr>
+            <td><strong>Key Derivation</strong></td>
+            <td>PBKDF2 / Argon2</td>
+            <td>High-iteration key stretching utilizing native platform secure keystores.</td>
+          </tr>
+          <tr>
+            <td><strong>Peer Sync Protocol</strong></td>
+            <td>Direct Wi-Fi Socket (P2P)</td>
+            <td>Authenticated ephemeral local subnet sockets with zero external relay hops.</td>
+          </tr>
+          <tr>
+            <td><strong>Cloud Sync Engine</strong></td>
+            <td>Zero-Knowledge AES-256-GCM</td>
+            <td>All data records encrypted client-side before upload to cloud storage.</td>
+          </tr>
+          <tr>
+            <td><strong>Memory Footprint</strong></td>
+            <td>&lt; 95 MB RAM</td>
+            <td>High-efficiency compiled native Flutter binary with zero heavy Chromium runtimes.</td>
+          </tr>
+          <tr>
+            <td><strong>Statement Engine</strong></td>
+            <td>Vector PDF Spooler</td>
+            <td>Audit-grade statement generation with running balance verification and filtering.</td>
+          </tr>
+          <tr>
+            <td><strong>Android Permissions</strong></td>
+            <td>Zero Excessive Permissions</td>
+            <td>Strict Scoped Storage (SAF) and biometric unlock; no broad storage/dump access.</td>
+          </tr>
+          <tr>
+            <td><strong>Windows Deployment</strong></td>
+            <td>Inno Setup / Portable ZIP</td>
+            <td>Clean 64-bit native distribution with zero required administrative registry hooks.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- Security CTA Banner -->
+  <div class="container">
+    <div class="security-banner">
+      <h3 class="security-title">Ready to Take Control of Your Financial Privacy?</h3>
+      <p class="security-desc">Download Nuvra today. Experience true bank-grade ledger security without giving away your personal financial details.</p>
+      <a href="download.html" class="btn-hero-primary" style="display: inline-flex; margin-top: 10px;">Get Nuvra Free v1.2.0</a>
+    </div>
+  </div>
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-content">
+      <p class="footer-copy">&copy; 2026 Nuvra. Offline-First Bank-Grade Financial Vault.</p>
+      <ul class="footer-links" aria-label="Footer navigation">
+        <li><a href="index.html" class="footer-link">Home</a></li>
+        <li><a href="download.html" class="footer-link">Downloads</a></li>
+        <li><a href="features.html" class="footer-link">Features</a></li>
+        <li><a href="preview.html" class="footer-link">UI Preview</a></li>
+        <li><a href="guide.html" class="footer-link">Installation</a></li>
+        <li><a href="release-notes.html" class="footer-link">Release Notes</a></li>
+        <li><a href="privacy.html" class="footer-link">Privacy Policy</a></li>
+        <li><a href="terms.html" class="footer-link">Terms of Service</a></li>
+        <li><a href="charter.html" class="footer-link">Compliance Charter</a></li>
+      </ul>
+
+      <!-- Public Business Details Grid -->
+      <div class="footer-business-details">
+        <div class="business-col">
+          <span class="business-title">Developer &amp; Legal Owner</span>
+          <span class="business-text"><strong>Prabal Shakya</strong></span>
+          <span class="business-text" style="color: var(--text-muted); font-size: 0.78rem;">Data Fiduciary &bull; Sole Proprietor</span>
+        </div>
+        <div class="business-col">
+          <span class="business-title">Governing Jurisdiction</span>
+          <span class="business-text">Republic of India</span>
+          <span class="business-text" style="color: var(--text-muted); font-size: 0.78rem;">Contract Act 1872 &bull; IT Act 2000</span>
+        </div>
+        <div class="business-col">
+          <span class="business-title">Grievance &amp; Official Inquiries</span>
+          <a href="mailto:prabalshakya262@gmail.com" class="business-link">prabalshakya262@gmail.com</a>
+          <span class="business-text" style="color: var(--text-muted); font-size: 0.75rem;">Response timeline: &lt; 48 hours</span>
+        </div>
+        <div class="business-col">
+          <span class="business-title">Statutory Compliance</span>
+          <span class="business-text">DPDP Act 2023 &bull; GDPR &bull; CCPA</span>
+          <span class="business-text" style="color: var(--text-muted); font-size: 0.78rem;">100% Offline Vault &bull; Non-Custodial</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- GDPR / ePrivacy Cookie Consent Banner -->
+  <div class="cookie-banner" id="cookieBanner" role="dialog" aria-live="polite" aria-label="Privacy and Cookie Consent">
+    <div class="cookie-content">
+      <div class="cookie-title">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color: #10b981;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        Zero Tracking &amp; Privacy First
+      </div>
+      <p class="cookie-text">
+        Nuvra does not use tracking, advertising, or profiling cookies. We only store strictly essential client preferences locally in your browser. Read our <a href="privacy.html" class="cookie-link">Privacy Policy</a> to learn more.
+      </p>
+    </div>
+    <div class="cookie-actions">
+      <button class="btn-cookie-essential" onclick="dismissCookieBanner('essential')">Essential Only</button>
+      <button class="btn-cookie-accept" onclick="dismissCookieBanner('all')">Accept Preferences</button>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="Back to Top">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="assets/qrcode.min.js"></script>
+  <script>
+    // Mobile Navigation Toggle & Close
+    function toggleMobileNav() {
+      const drawer = document.getElementById('mobileNavDrawer');
+      const toggle = document.getElementById('mobileNavToggle');
+      if (drawer && toggle) {
+        drawer.classList.toggle('open');
+        toggle.classList.toggle('open');
+        const isOpen = drawer.classList.contains('open');
+        toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      }
+    }
+
+    function closeMobileNav() {
+      const drawer = document.getElementById('mobileNavDrawer');
+      const toggle = document.getElementById('mobileNavToggle');
+      if (drawer && toggle) {
+        drawer.classList.remove('open');
+        toggle.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+    }
+
+    // Back to top scroll listener
+    window.addEventListener('scroll', () => {
+      const btn = document.getElementById('backToTop');
+      if (btn) {
+        if (window.scrollY > 350) {
+          btn.classList.add('visible');
+        } else {
+          btn.classList.remove('visible');
+        }
+      }
+    });
+
+    // 1-Click Copy Hash Helper
+    function copyHash(btn, hash) {
+      navigator.clipboard.writeText(hash).then(() => {
+        const originalText = btn.textContent;
+        btn.textContent = 'Copied! \u2713';
+        btn.classList.add('copied');
+        setTimeout(() => {
+          btn.textContent = originalText;
+          btn.classList.remove('copied');
+        }, 2000);
+      });
+    }
+
+    // FAQ Accordion Toggle
+    function toggleFaq(btn) {
+      const card = btn.closest('.faq-card');
+      if (card) {
+        card.classList.toggle('open');
+      }
+    }
+
+    // Cookie Banner Consent Check
+    function checkCookieConsent() {
+      const consent = localStorage.getItem('nuvra_cookie_consent');
+      if (!consent) {
+        setTimeout(() => {
+          const banner = document.getElementById('cookieBanner');
+          if (banner) banner.classList.add('visible');
+        }, 800);
+      }
+    }
+
+    function dismissCookieBanner(type) {
+      localStorage.setItem('nuvra_cookie_consent', type);
+      const banner = document.getElementById('cookieBanner');
+      if (banner) banner.classList.remove('visible');
+    }
+
+    window.addEventListener('DOMContentLoaded', checkCookieConsent);
+    
+  </script>
+</body>
+</html>

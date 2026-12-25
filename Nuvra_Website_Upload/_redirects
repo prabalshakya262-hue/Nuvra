@@ -1,0 +1,6 @@
+# Cloudflare Pages URL Aliases
+# Note: Cloudflare Pages automatically maps /page to page.html
+# DO NOT redirect clean URLs back to .html to prevent ERR_TOO_MANY_REDIRECTS
+
+/downloads /download 301
+/releases /release-notes 301

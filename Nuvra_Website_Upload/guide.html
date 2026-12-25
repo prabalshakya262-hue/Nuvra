@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuvra Installation & Setup Guide</title>
+  <meta name="description" content="Step-by-step installation instructions for Windows 10/11, Windows 7/8.1, Android sideloading, encrypted local Wi-Fi synchronization setup, and FAQ.">
+  <meta name="author" content="Prabal Shakya">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#09090b">
+  <link rel="canonical" href="https://nuvra.pages.dev/guide.html">
+
+  <!-- Open Graph / Facebook / LinkedIn -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nuvra.pages.dev/guide.html">
+  <meta property="og:site_name" content="Nuvra">
+  <meta property="og:title" content="Nuvra Installation & Setup Guide">
+  <meta property="og:description" content="Step-by-step installation instructions for Windows 10/11, Windows 7/8.1, Android sideloading, encrypted local Wi-Fi synchronization setup, and FAQ.">
+  <meta property="og:image" content="https://nuvra.pages.dev/assets/og-preview.png?v=4">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Nuvra - Sovereign Wealth Vault for Windows and Android">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://nuvra.pages.dev/guide.html">
+  <meta name="twitter:title" content="Nuvra Installation & Setup Guide">
+  <meta name="twitter:description" content="Step-by-step installation instructions for Windows 10/11, Windows 7/8.1, Android sideloading, encrypted local Wi-Fi synchronization setup, and FAQ.">
+  <meta name="twitter:image" content="https://nuvra.pages.dev/assets/og-preview.png?v=4">
+
+  <!-- Complete Favicon Icons -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=4">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png?v=4">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png?v=4">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png?v=4">
+  <link rel="shortcut icon" href="assets/favicon.ico?v=4">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <div class="ambient-glow"></div>
+  <!-- Navigation Header -->
+  <header class="navbar" role="banner">
+    <div class="container nav-container">
+      <a href="index.html" class="brand" aria-label="Nuvra Homepage">
+        <picture>
+          <source srcset="assets/logo.webp?v=4" type="image/webp">
+          <img src="assets/logo.png?v=4" alt="Nuvra Vault Logo" class="brand-logo" width="36" height="36">
+        </picture>
+        <div class="brand-text">
+          <span class="brand-title">NUVRA</span>
+          <span class="brand-subtitle">OFFLINE VAULT</span>
+        </div>
+      </a>
+      <ul class="nav-links" role="navigation" aria-label="Main navigation">
+        <li><a href="index.html" class="nav-link ">Home</a></li>
+        <li><a href="download.html" class="nav-link ">Downloads</a></li>
+        <li><a href="features.html" class="nav-link ">Features</a></li>
+        <li><a href="preview.html" class="nav-link ">UI Preview</a></li>
+        <li><a href="guide.html" class="nav-link active">Installation</a></li>
+        <li><a href="release-notes.html" class="nav-link ">Release Notes</a></li>
+      </ul>
+      <a href="download.html" class="nav-cta" id="navCta">Download Free</a>
+      <button class="mobile-nav-toggle" id="mobileNavToggle" onclick="toggleMobileNav()" aria-label="Toggle Navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav-drawer" id="mobileNavDrawer" role="navigation" aria-label="Mobile navigation">
+    <a href="index.html" class="mobile-nav-item " onclick="closeMobileNav()">Home</a>
+    <a href="download.html" class="mobile-nav-item " onclick="closeMobileNav()">Downloads</a>
+    <a href="features.html" class="mobile-nav-item " onclick="closeMobileNav()">Features &amp; Security</a>
+    <a href="preview.html" class="mobile-nav-item " onclick="closeMobileNav()">UI Preview &amp; Video</a>
+    <a href="guide.html" class="mobile-nav-item active" onclick="closeMobileNav()">Installation Guide</a>
+    <a href="release-notes.html" class="mobile-nav-item " onclick="closeMobileNav()">Release Notes</a>
+    <a href="privacy.html" class="mobile-nav-item " onclick="closeMobileNav()">Privacy Policy</a>
+    <a href="terms.html" class="mobile-nav-item " onclick="closeMobileNav()">Terms of Service</a>
+    <a href="charter.html" class="mobile-nav-item " onclick="closeMobileNav()">Compliance Charter</a>
+    <a href="download.html" class="btn-hero-primary" style="margin-top: 8px; width: 100%; justify-content: center; font-size: 0.95rem; padding: 12px 20px;" onclick="closeMobileNav()">Download Free v1.2.0</a>
+  </div>
+  <main id="main">
+  <!-- Subpage Header -->
+  <section class="page-header">
+    <div class="container">
+      <div class="page-badge">DOCUMENTATION &amp; SETUP GUIDES</div>
+      <h1 class="page-title">Installation &amp; Setup Guide</h1>
+      <p class="page-subtitle">Simple, step-by-step instructions to get Nuvra up and running on your Windows PC and Android smartphone in under 60 seconds.</p>
+    </div>
+  </section>
+
+  <!-- Installation Steps Section -->
+  <section class="guide" style="padding-top: 10px;">
+    <div class="container">
+      <div class="guide-tabs">
+        <button class="tab-btn active" onclick="switchTab('win')">Windows PC</button>
+        <button class="tab-btn" onclick="switchTab('android')">Android Phone</button>
+      </div>
+
+      <!-- Windows Panel -->
+      <div class="guide-panel active" id="tab-win">
+        <div class="guide-content">
+          <ul class="step-list">
+            <li class="step-item">
+              <span class="step-number">1</span>
+              <div>
+                <h4 class="step-title">Download the Windows Package</h4>
+                <p class="step-desc">Pick <strong>Official Windows Installer (.exe)</strong> for Windows 10/11, or <strong>Portable Edition (.zip)</strong> for USB or zero-install standalone usage.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-number">2</span>
+              <div>
+                <h4 class="step-title">Verified Clean Execution</h4>
+                <p class="step-desc">Double-click <code>Nuvra_Setup.exe</code> to install. Because Nuvra is independent open-source software, Windows SmartScreen may check newly published binaries. Click <em>More info</em> &rarr; <em>Run anyway</em>. You can verify the hash anytime against our clean 0/72 VirusTotal report.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-number">3</span>
+              <div>
+                <h4 class="step-title">Launch &amp; Track Instantly</h4>
+                <p class="step-desc">Open Nuvra from your desktop or start menu. Go to Settings to optionally link your smartphone via Direct Local Wi-Fi Sync or Zero-Knowledge Encrypted Cloud Sync.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Android Panel -->
+      <div class="guide-panel" id="tab-android">
+        <div class="guide-two-col">
+          <div class="guide-content">
+            <ul class="step-list">
+              <li class="step-item">
+                <span class="step-number">1</span>
+                <div>
+                  <h4 class="step-title">Download Modern ARM APK</h4>
+                  <p class="step-desc">Download <strong>Modern Smartphones (64-bit)</strong> (recommended for 98% of devices). For older phones, choose the 32-bit APK from alternate options on the <a href="download.html" style="color: var(--accent);">Downloads page</a>.</p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-number">2</span>
+                <div>
+                  <h4 class="step-title">Allow Unknown Apps</h4>
+                  <p class="step-desc">Open the downloaded APK. If Android prompts that installation from Chrome or your file manager is blocked, tap <em>Settings</em> and toggle <em>Allow from this source</em>.</p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-number">3</span>
+                <div>
+                  <h4 class="step-title">Install &amp; Sync Seamlessly</h4>
+                  <p class="step-desc">Tap <em>Install</em>. Once installed, open Nuvra and head to Settings to sync transactions in real time with your Windows PC via Direct Local Wi-Fi or zero-knowledge cloud backup.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div style="display: flex; justify-content: center;">
+            <div class="phone-mockup-card" style="max-width: 260px; box-shadow: 0 16px 40px rgba(0,0,0,0.6);">
+              <div class="phone-mockup-screen">
+                <picture>
+                  <source srcset="assets/preview_android_ledger.webp" type="image/webp">
+                  <img src="assets/preview_android_ledger.png" alt="Nuvra Android App Ledger Interface - Real Hardware Screenshot" width="456" height="1024" loading="lazy" decoding="async">
+                </picture>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Wi-Fi & Cloud Sync Setup Guides -->
+      <div class="features-grid" style="margin-top: 40px;">
+        <div class="feature-card">
+          <div class="feature-icon emerald">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+          </div>
+          <h3 class="feature-title">Direct Wi-Fi Sync (Zero-Cloud P2P)</h3>
+          <p class="feature-desc">Ensure both your PC and phone are on the same Wi-Fi router. In Nuvra Settings, tap <strong>"Direct Local Wi-Fi Sync"</strong>. Devices discover each other automatically and synchronize your ledger peer-to-peer in under 2 seconds.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </div>
+          <h3 class="feature-title">Zero-Knowledge Cloud Backup</h3>
+          <p class="feature-desc">Set your personal master sync key in Settings. Before any record leaves your phone or PC, it is encrypted locally with AES-256-GCM. Cloud servers only store opaque encrypted blobs that nobody else can inspect.</p>
+        </div>
+      </div>
+
+      <!-- Printable User Guides (PDF) -->
+      <div style="margin-top: 44px;">
+        <div class="section-header">
+          <h2 class="section-title">Printable PDF Guides &amp; Instant Help</h2>
+          <p class="section-desc">Save or share plain-English 1-page guides for setup, Wi-Fi sync, backups, troubleshooting, and every Nuvra feature.</p>
+        </div>
+        <div class="trust-bar-grid">
+          <a href="docs/Nuvra_Quick_Start_Guide.pdf" target="_blank" rel="noopener" class="trust-card link">
+            <div class="trust-icon-box green">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            </div>
+            <div>
+              <div class="trust-title">Quick Start &amp; Install (PDF) &rarr;</div>
+              <div class="trust-desc">1 page &bull; Setup steps, popup tips &amp; SHA-256 verification</div>
+            </div>
+          </a>
+          <a href="docs/Nuvra_WiFi_Sync_Guide.pdf" target="_blank" rel="noopener" class="trust-card link">
+            <div class="trust-icon-box blue">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+            </div>
+            <div>
+              <div class="trust-title">Wi-Fi Sync Guide (PDF) &rarr;</div>
+              <div class="trust-desc">1 page &bull; Direct phone-to-PC sync &amp; firewall setup</div>
+            </div>
+          </a>
+          <a href="docs/Nuvra_Backup_and_Recovery_Guide.pdf" target="_blank" rel="noopener" class="trust-card link">
+            <div class="trust-icon-box indigo">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div>
+              <div class="trust-title">Backup &amp; Recovery (PDF) &rarr;</div>
+              <div class="trust-desc">1 page &bull; Offline .finvault files &amp; Cloud Recovery Kit</div>
+            </div>
+          </a>
+          <a href="docs/Nuvra_FAQ_and_Help.pdf" target="_blank" rel="noopener" class="trust-card link">
+            <div class="trust-icon-box purple">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            </div>
+            <div>
+              <div class="trust-title">FAQ &amp; Help (PDF) &rarr;</div>
+              <div class="trust-desc">1 page &bull; Instant solutions for everyday questions</div>
+            </div>
+          </a>
+          <a href="docs/Nuvra_User_Features_Guide.pdf" target="_blank" rel="noopener" class="trust-card link">
+            <div class="trust-icon-box green">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            </div>
+            <div>
+              <div class="trust-title">All Features Guide (PDF) &rarr;</div>
+              <div class="trust-desc">2 pages &bull; Plain-English tour of every Nuvra feature</div>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- FAQ Section -->
+      <div class="faq-section">
+        <div class="section-header">
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-desc">Got questions about how Nuvra protects your data? Find quick answers below.</p>
+        </div>
+
+        <div class="faq-grid">
+          <div class="faq-card">
+            <button type="button" class="faq-question" onclick="toggleFaq(this)">
+              <span>Is Nuvra really 100% free with no ads or subscriptions?</span>
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+            </button>
+            <div class="faq-answer">
+              Yes, absolutely. Nuvra is built as independent personal finance software. There are no subscriptions, no locked premium tiers, zero advertisements, and no monetization of your personal data.
+            </div>
+          </div>
+
+          <div class="faq-card">
+            <button type="button" class="faq-question" onclick="toggleFaq(this)">
+              <span>Where is my data stored on my computer and smartphone?</span>
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+            </button>
+            <div class="faq-answer">
+              Your financial records are written exclusively to a local SQLite database encrypted with SQLCipher AES-256 located inside the app's sandboxed storage directory. On Windows, credentials use Windows Credential Locker; on Android, the system Keystore.
+            </div>
+          </div>
+
+          <div class="faq-card">
+            <button type="button" class="faq-question" onclick="toggleFaq(this)">
+              <span>How does Direct Wi-Fi Sync work without the internet?</span>
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+            </button>
+            <div class="faq-answer">
+              Direct Local Wi-Fi Sync utilizes local UDP discovery and TCP peer-to-peer authenticated sockets across your local network subnet. It does not require an active internet connection or third-party servers.
+            </div>
+          </div>
+
+          <div class="faq-card">
+            <button type="button" class="faq-question" onclick="toggleFaq(this)">
+              <span>How do I export or backup my data?</span>
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+            </button>
+            <div class="faq-answer">
+              You can export bank-grade PDF statements with running balances directly from the Ledger or Dashboard, or generate an encrypted offline vault snapshot from Settings &gt; Disaster Recovery.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- Security CTA Banner -->
+  <div class="container">
+    <div class="security-banner">
+      <h3 class="security-title">Ready to Take Control of Your Financial Privacy?</h3>
+      <p class="security-desc">Download Nuvra today. Experience true bank-grade ledger security without giving away your personal financial details.</p>
+      <a href="download.html" class="btn-hero-primary" style="display: inline-flex; margin-top: 10px;">Get Nuvra Free v1.2.0</a>
+    </div>
+  </div>
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-content">
+      <p class="footer-copy">&copy; 2026 Nuvra. Offline-First Bank-Grade Financial Vault.</p>
+      <ul class="footer-links" aria-label="Footer navigation">
+        <li><a href="index.html" class="footer-link">Home</a></li>
+        <li><a href="download.html" class="footer-link">Downloads</a></li>
+        <li><a href="features.html" class="footer-link">Features</a></li>
+        <li><a href="preview.html" class="footer-link">UI Preview</a></li>
+        <li><a href="guide.html" class="footer-link">Installation</a></li>
+        <li><a href="release-notes.html" class="footer-link">Release Notes</a></li>
+        <li><a href="privacy.html" class="footer-link">Privacy Policy</a></li>
+        <li><a href="terms.html" class="footer-link">Terms of Service</a></li>
+        <li><a href="charter.html" class="footer-link">Compliance Charter</a></li>
+      </ul>
+
+      <!-- Public Business Details Grid -->
+      <div class="footer-business-details">
+        <div class="business-col">
+          <span class="business-title">Developer &amp; Legal Owner</span>
+          <span class="business-text"><strong>Prabal Shakya</strong></span>
+          <span class="business-text" style="color: var(--text-muted); font-size: 0.78rem;">Data Fiduciary &bull; Sole Proprietor</span>
+        </div>
+        <div class="business-col">
+          <span class="business-title">Governing Jurisdiction</span>
+          <span class="business-text">Republic of India</span>
+          <span class="business-text" style="color: var(--text-muted); font-size: 0.78rem;">Contract Act 1872 &bull; IT Act 2000</span>
+        </div>
+        <div class="business-col">
+          <span class="business-title">Grievance &amp; Official Inquiries</span>
+          <a href="mailto:prabalshakya262@gmail.com" class="business-link">prabalshakya262@gmail.com</a>
+          <span class="business-text" style="color: var(--text-muted); font-size: 0.75rem;">Response timeline: &lt; 48 hours</span>
+        </div>
+        <div class="business-col">
+          <span class="business-title">Statutory Compliance</span>
+          <span class="business-text">DPDP Act 2023 &bull; GDPR &bull; CCPA</span>
+          <span class="business-text" style="color: var(--text-muted); font-size: 0.78rem;">100% Offline Vault &bull; Non-Custodial</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- GDPR / ePrivacy Cookie Consent Banner -->
+  <div class="cookie-banner" id="cookieBanner" role="dialog" aria-live="polite" aria-label="Privacy and Cookie Consent">
+    <div class="cookie-content">
+      <div class="cookie-title">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color: #10b981;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        Zero Tracking &amp; Privacy First
+      </div>
+      <p class="cookie-text">
+        Nuvra does not use tracking, advertising, or profiling cookies. We only store strictly essential client preferences locally in your browser. Read our <a href="privacy.html" class="cookie-link">Privacy Policy</a> to learn more.
+      </p>
+    </div>
+    <div class="cookie-actions">
+      <button class="btn-cookie-essential" onclick="dismissCookieBanner('essential')">Essential Only</button>
+      <button class="btn-cookie-accept" onclick="dismissCookieBanner('all')">Accept Preferences</button>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="Back to Top">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="assets/qrcode.min.js"></script>
+  <script>
+    // Mobile Navigation Toggle & Close
+    function toggleMobileNav() {
+      const drawer = document.getElementById('mobileNavDrawer');
+      const toggle = document.getElementById('mobileNavToggle');
+      if (drawer && toggle) {
+        drawer.classList.toggle('open');
+        toggle.classList.toggle('open');
+        const isOpen = drawer.classList.contains('open');
+        toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      }
+    }
+
+    function closeMobileNav() {
+      const drawer = document.getElementById('mobileNavDrawer');
+      const toggle = document.getElementById('mobileNavToggle');
+      if (drawer && toggle) {
+        drawer.classList.remove('open');
+        toggle.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+    }
+
+    // Back to top scroll listener
+    window.addEventListener('scroll', () => {
+      const btn = document.getElementById('backToTop');
+      if (btn) {
+        if (window.scrollY > 350) {
+          btn.classList.add('visible');
+        } else {
+          btn.classList.remove('visible');
+        }
+      }
+    });
+
+    // 1-Click Copy Hash Helper
+    function copyHash(btn, hash) {
+      navigator.clipboard.writeText(hash).then(() => {
+        const originalText = btn.textContent;
+        btn.textContent = 'Copied! \u2713';
+        btn.classList.add('copied');
+        setTimeout(() => {
+          btn.textContent = originalText;
+          btn.classList.remove('copied');
+        }, 2000);
+      });
+    }
+
+    // FAQ Accordion Toggle
+    function toggleFaq(btn) {
+      const card = btn.closest('.faq-card');
+      if (card) {
+        card.classList.toggle('open');
+      }
+    }
+
+    // Cookie Banner Consent Check
+    function checkCookieConsent() {
+      const consent = localStorage.getItem('nuvra_cookie_consent');
+      if (!consent) {
+        setTimeout(() => {
+          const banner = document.getElementById('cookieBanner');
+          if (banner) banner.classList.add('visible');
+        }, 800);
+      }
+    }
+
+    function dismissCookieBanner(type) {
+      localStorage.setItem('nuvra_cookie_consent', type);
+      const banner = document.getElementById('cookieBanner');
+      if (banner) banner.classList.remove('visible');
+    }
+
+    window.addEventListener('DOMContentLoaded', checkCookieConsent);
+    
+  </script>
+</body>
+</html>

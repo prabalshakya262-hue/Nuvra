@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuvra UI Preview & Video Walkthrough</title>
+  <meta name="description" content="Experience Nuvra's authentic dark UI, real-time portfolio net-worth charts, 60 FPS walkthrough video, and mobile ledger workflows before downloading.">
+  <meta name="author" content="Prabal Shakya">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#09090b">
+  <link rel="canonical" href="https://nuvra.pages.dev/preview.html">
+
+  <!-- Open Graph / Facebook / LinkedIn -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nuvra.pages.dev/preview.html">
+  <meta property="og:site_name" content="Nuvra">
+  <meta property="og:title" content="Nuvra UI Preview & Video Walkthrough">
+  <meta property="og:description" content="Experience Nuvra's authentic dark UI, real-time portfolio net-worth charts, 60 FPS walkthrough video, and mobile ledger workflows before downloading.">
+  <meta property="og:image" content="https://nuvra.pages.dev/assets/og-preview.png?v=4">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Nuvra - Sovereign Wealth Vault for Windows and Android">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://nuvra.pages.dev/preview.html">
+  <meta name="twitter:title" content="Nuvra UI Preview & Video Walkthrough">
+  <meta name="twitter:description" content="Experience Nuvra's authentic dark UI, real-time portfolio net-worth charts, 60 FPS walkthrough video, and mobile ledger workflows before downloading.">
+  <meta name="twitter:image" content="https://nuvra.pages.dev/assets/og-preview.png?v=4">
+
+  <!-- Complete Favicon Icons -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=4">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png?v=4">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png?v=4">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png?v=4">
+  <link rel="shortcut icon" href="assets/favicon.ico?v=4">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <div class="ambient-glow"></div>
+  <!-- Navigation Header -->
+  <header class="navbar" role="banner">
+    <div class="container nav-container">
+      <a href="index.html" class="brand" aria-label="Nuvra Homepage">
+        <picture>
+          <source srcset="assets/logo.webp?v=4" type="image/webp">
+          <img src="assets/logo.png?v=4" alt="Nuvra Vault Logo" class="brand-logo" width="36" height="36">
+        </picture>
+        <div class="brand-text">
+          <span class="brand-title">NUVRA</span>
+          <span class="brand-subtitle">OFFLINE VAULT</span>
+        </div>
+      </a>
+      <ul class="nav-links" role="navigation" aria-label="Main navigation">
+        <li><a href="index.html" class="nav-link ">Home</a></li>
+        <li><a href="download.html" class="nav-link ">Downloads</a></li>
+        <li><a href="features.html" class="nav-link ">Features</a></li>
+        <li><a href="preview.html" class="nav-link active">UI Preview</a></li>
+        <li><a href="guide.html" class="nav-link ">Installation</a></li>
+        <li><a href="release-notes.html" class="nav-link ">Release Notes</a></li>
+      </ul>
+      <a href="download.html" class="nav-cta" id="navCta">Download Free</a>
+      <button class="mobile-nav-toggle" id="mobileNavToggle" onclick="toggleMobileNav()" aria-label="Toggle Navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav-drawer" id="mobileNavDrawer" role="navigation" aria-label="Mobile navigation">
+    <a href="index.html" class="mobile-nav-item " onclick="closeMobileNav()">Home</a>
+    <a href="download.html" class="mobile-nav-item " onclick="closeMobileNav()">Downloads</a>
+    <a href="features.html" class="mobile-nav-item " onclick="closeMobileNav()">Features &amp; Security</a>
+    <a href="preview.html" class="mobile-nav-item active" onclick="closeMobileNav()">UI Preview &amp; Video</a>
+    <a href="guide.html" class="mobile-nav-item " onclick="closeMobileNav()">Installation Guide</a>
+    <a href="release-notes.html" class="mobile-nav-item " onclick="closeMobileNav()">Release Notes</a>
+    <a href="privacy.html" class="mobile-nav-item " onclick="closeMobileNav()">Privacy Policy</a>
+    <a href="terms.html" class="mobile-nav-item " onclick="closeMobileNav()">Terms of Service</a>
+    <a href="charter.html" class="mobile-nav-item " onclick="closeMobileNav()">Compliance Charter</a>
+    <a href="download.html" class="btn-hero-primary" style="margin-top: 8px; width: 100%; justify-content: center; font-size: 0.95rem; padding: 12px 20px;" onclick="closeMobileNav()">Download Free v1.2.0</a>
+  </div>
+  <main id="main">
+  <!-- Subpage Header -->
+  <section class="page-header">
+    <div class="container">
+      <div class="page-badge">AUTHENTIC EXPERIENCE &bull; LIVE INSPECTION</div>
+      <h1 class="page-title">Experience the Sovereign Vault</h1>
+      <p class="page-subtitle">Inspect the personal wealth dashboard, accounts carousel, transaction ledger, and metrics, or watch the 60 FPS walkthrough video.</p>
+    </div>
+  </section>
+
+  <!-- Interactive Showcase Preview Section -->
+  <section class="hero-preview-section" id="preview" style="padding-top: 10px;">
+    <div class="container">
+
+      <div class="showcase-switcher">
+        <button type="button" class="showcase-tab active" id="tabShowcaseOverview" onclick="switchShowcase('overview')">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          <span>Financial Overview</span>
+        </button>
+        <button type="button" class="showcase-tab" id="tabShowcaseLedger" onclick="switchShowcase('ledger')">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          <span>Transaction Ledger</span>
+        </button>
+        <button type="button" class="showcase-tab" id="tabShowcasePortfolio" onclick="switchShowcase('portfolio')">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+          <span>Portfolio &amp; Vaults</span>
+        </button>
+        <button type="button" class="showcase-tab" id="tabShowcaseVideo" onclick="switchShowcase('video')">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8" fill="currentColor"/></svg>
+          <span>Video Walkthrough (60 FPS)</span>
+        </button>
+      </div>
+
+      <!-- Video Player Window (Walkthrough) -->
+      <div class="video-window-mockup" id="showcaseVideoWindow" style="display: none;">
+        <div class="video-container">
+          <video controls preload="metadata" poster="assets/preview_overview.png" class="showcase-video" id="walkthroughVideo">
+            <source src="assets/Finflow_App_Walkthrough.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+      </div>
+
+      <!-- Real App Window (Authentic Desktop Screenshots) -->
+      <div class="app-window-mockup" id="showcaseUiWindow">
+        <div class="window-titlebar">
+          <div class="window-dots">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <div class="window-title" id="showcaseWindowTitle">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            <span>Nuvra &mdash; Financial Overview (Offline Vault)</span>
+          </div>
+          <div class="window-status-pill">
+            <span class="status-pulse"></span>
+            <span>100% OFFLINE</span>
+          </div>
+        </div>
+
+        <!-- Frame 1: Overview -->
+        <div class="real-screenshot-frame" id="frameOverview">
+          <picture>
+            <source srcset="assets/preview_overview.webp" type="image/webp">
+            <img src="assets/preview_overview.png" alt="Nuvra Desktop Financial Overview - Real Application Interface" class="real-app-img" width="1366" height="728">
+          </picture>
+        </div>
+
+        <!-- Frame 2: Ledger -->
+        <div class="real-screenshot-frame" id="frameLedger" style="display: none;">
+          <picture>
+            <source srcset="assets/preview_ledger.webp" type="image/webp">
+            <img src="assets/preview_ledger.png" alt="Nuvra Double-Entry Transaction Ledger - Real Application Interface" loading="lazy" decoding="async" class="real-app-img" width="1366" height="727">
+          </picture>
+        </div>
+
+        <!-- Frame 3: Portfolio -->
+        <div class="real-screenshot-frame" id="framePortfolio" style="display: none;">
+          <picture>
+            <source srcset="assets/preview_portfolio.webp" type="image/webp">
+            <img src="assets/preview_portfolio.png" alt="Nuvra Portfolio and Vaults - Real Application Interface" loading="lazy" decoding="async" class="real-app-img" width="1366" height="730">
+          </picture>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Deep-Dive Architecture & Core Views Section (Zero Duplicate Images) -->
+  <section class="container" style="padding: 60px 20px 80px;">
+    <div class="section-header" style="text-align: center; margin-bottom: 48px;">
+      <div class="badge" style="margin-bottom: 12px; display: inline-flex;">
+        <span class="badge-dot"></span>
+        <span>INTERFACE ARCHITECTURE</span>
+      </div>
+      <h2 class="section-title">Deep Dive: Core System Workflows</h2>
+      <p class="section-desc">Clean, dark glassmorphism aesthetic engineered with Flutter &amp; SQLite. Zero bloat, instant keybindings, and true hardware responsiveness.</p>
+    </div>
+
+    <div class="grid-3" style="gap: 28px;">
+      <!-- Workflow 1 Card -->
+      <div class="feature-screenshot-card" style="display: flex; flex-direction: column; justify-content: space-between;">
+        <div style="padding: 28px 24px;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+            <div class="feature-icon emerald" style="margin-bottom: 0; width: 44px; height: 44px;">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+            </div>
+            <span class="screenshot-badge">Command Center</span>
+          </div>
+          <h3 style="font-size: 1.2rem; color: #fff; font-weight: 700; margin-bottom: 10px;">Financial Overview</h3>
+          <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">
+            High-level telemetry dashboard calculating total net worth in real time, live cashflow savings ratios (96% dynamic index), categorized expense breakdowns, and automated statements.
+          </p>
+          <ul style="list-style: none; padding: 0; margin: 0 0 24px 0; color: var(--text-muted); font-size: 0.85rem; line-height: 1.8;">
+            <li style="display: flex; align-items: center; gap: 8px;"><svg viewBox="0 0 20 20" width="16" height="16" fill="#10b981"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Real-time multi-account net worth aggregation</li>
+            <li style="display: flex; align-items: center; gap: 8px;"><svg viewBox="0 0 20 20" width="16" height="16" fill="#10b981"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Dynamic monthly cashflow velocity index</li>
+            <li style="display: flex; align-items: center; gap: 8px;"><svg viewBox="0 0 20 20" width="16" height="16" fill="#10b981"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> 1-click audit-ready encrypted PDF export</li>
+          </ul>
+        </div>
+        <div style="padding: 0 24px 24px;">
+          <button type="button" class="btn-cookie-essential" style="width: 100%; text-align: center; justify-content: center; display: flex; align-items: center; gap: 6px;" onclick="switchShowcase('overview'); window.scrollTo({top: 200, behavior: 'smooth'})">
+            <span>Inspect in Main Viewer</span>
+            <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor"><path fill-rule="evenodd" d="M14.707 12.707a1 1 0 01-1.414 0L10 9.414l-3.293 3.293a1 1 0 01-1.414-1.414l4-4a1 1 0 011.414 0l4 4a1 1 0 010 1.414z" clip-rule="evenodd"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Workflow 2 Card -->
+      <div class="feature-screenshot-card" style="display: flex; flex-direction: column; justify-content: space-between;">
+        <div style="padding: 28px 24px;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+            <div class="feature-icon indigo" style="margin-bottom: 0; width: 44px; height: 44px;">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <span class="screenshot-badge" style="color: #818cf8; background: rgba(99, 102, 241, 0.12); border-color: rgba(99, 102, 241, 0.25);">Double-Entry</span>
+          </div>
+          <h3 style="font-size: 1.2rem; color: #fff; font-weight: 700; margin-bottom: 10px;">Transaction Ledger</h3>
+          <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">
+            Blazing-fast transaction search with instant hotkey indexing (<code>/</code>), multi-type filter chips (Income, Expense, Transfers), and immutable audit trails with zero network delay.
+          </p>
+          <ul style="list-style: none; padding: 0; margin: 0 0 24px 0; color: var(--text-muted); font-size: 0.85rem; line-height: 1.8;">
+            <li style="display: flex; align-items: center; gap: 8px;"><svg viewBox="0 0 20 20" width="16" height="16" fill="#818cf8"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Sub-millisecond local SQLite queries</li>
+            <li style="display: flex; align-items: center; gap: 8px;"><svg viewBox="0 0 20 20" width="16" height="16" fill="#818cf8"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Hotkey command palette navigation (<code>/</code>, <code>Ctrl+N</code>)</li>
+            <li style="display: flex; align-items: center; gap: 8px;"><svg viewBox="0 0 20 20" width="16" height="16" fill="#818cf8"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Exact debit/credit balancing with zero rounding drift</li>
+          </ul>
+        </div>
+        <div style="padding: 0 24px 24px;">
+          <button type="button" class="btn-cookie-essential" style="width: 100%; text-align: center; justify-content: center; display: flex; align-items: center; gap: 6px;" onclick="switchShowcase('ledger'); window.scrollTo({top: 200, behavior: 'smooth'})">
+            <span>Inspect in Main Viewer</span>
+            <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor"><path fill-rule="evenodd" d="M14.707 12.707a1 1 0 01-1.414 0L10 9.414l-3.293 3.293a1 1 0 01-1.414-1.414l4-4a1 1 0 011.414 0l4 4a1 1 0 010 1.414z" clip-rule="evenodd"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Workflow 3 Card -->
+      <div class="feature-screenshot-card" style="display: flex; flex-direction: column; justify-content: space-between;">
+        <div style="padding: 28px 24px;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+            <div class="feature-icon purple" style="margin-bottom: 0; width: 44px; height: 44px;">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+            </div>
+            <span class="screenshot-badge" style="color: #38bdf8; background: rgba(56, 189, 248, 0.12); border-color: rgba(56, 189, 248, 0.25);">Asset Partition</span>
+          </div>
+          <h3 style="font-size: 1.2rem; color: #fff; font-weight: 700; margin-bottom: 10px;">Portfolio &amp; Vaults</h3>
+          <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">
+            Strict compartmentalization of liquid checking, physical cash vaults, emergency reserve funds, and credit card limits without exposure to third-party scraping.
+          </p>
+          <ul style="list-style: none; padding: 0; margin: 0 0 24px 0; color: var(--text-muted); font-size: 0.85rem; line-height: 1.8;">
+            <li style="display: flex; align-items: center; gap: 8px;"><svg viewBox="0 0 20 20" width="16" height="16" fill="#38bdf8"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Liquid vs Illiquid capital segmentation</li>
+            <li style="display: flex; align-items: center; gap: 8px;"><svg viewBox="0 0 20 20" width="16" height="16" fill="#38bdf8"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Direct Wi-Fi LAN sync between PC and phone</li>
+            <li style="display: flex; align-items: center; gap: 8px;"><svg viewBox="0 0 20 20" width="16" height="16" fill="#38bdf8"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Client-side master key encryption (AES-256-GCM)</li>
+          </ul>
+        </div>
+        <div style="padding: 0 24px 24px;">
+          <button type="button" class="btn-cookie-essential" style="width: 100%; text-align: center; justify-content: center; display: flex; align-items: center; gap: 6px;" onclick="switchShowcase('portfolio'); window.scrollTo({top: 200, behavior: 'smooth'})">
+            <span>Inspect in Main Viewer</span>
+            <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor"><path fill-rule="evenodd" d="M14.707 12.707a1 1 0 01-1.414 0L10 9.414l-3.293 3.293a1 1 0 01-1.414-1.414l4-4a1 1 0 011.414 0l4 4a1 1 0 010 1.414z" clip-rule="evenodd"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Keyboard Navigation & Hotkey Guide -->
+  <section class="container" style="padding: 0 20px 80px;">
+    <div style="background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 36px 32px; box-shadow: var(--shadow-sm);">
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; margin-bottom: 24px;">
+        <div>
+          <h3 style="font-size: 1.25rem; font-weight: 700; color: #fff; margin-bottom: 4px;">Hardware Accelerated Navigation</h3>
+          <p style="color: var(--text-secondary); font-size: 0.9rem;">Engineered for fast, mouse-free financial entry on physical desktop keyboards.</p>
+        </div>
+        <span class="badge" style="font-size: 0.78rem;">DESKTOP SHORTCUTS</span>
+      </div>
+      <div class="grid-3" style="gap: 16px;">
+        <div style="display: flex; align-items: center; justify-content: space-between; padding: 14px 18px; background: var(--bg); border: 1px solid var(--border); border-radius: 12px;">
+          <span style="color: var(--text-secondary); font-size: 0.88rem;">Search All Transactions</span>
+          <kbd style="background: rgba(255,255,255,0.08); border: 1px solid var(--border); border-radius: 6px; padding: 4px 10px; font-size: 0.82rem; font-family: monospace; color: #fff;">/</kbd>
+        </div>
+        <div style="display: flex; align-items: center; justify-content: space-between; padding: 14px 18px; background: var(--bg); border: 1px solid var(--border); border-radius: 12px;">
+          <span style="color: var(--text-secondary); font-size: 0.88rem;">New Transaction Dialog</span>
+          <kbd style="background: rgba(255,255,255,0.08); border: 1px solid var(--border); border-radius: 6px; padding: 4px 10px; font-size: 0.82rem; font-family: monospace; color: #fff;">Ctrl + N</kbd>
+        </div>
+        <div style="display: flex; align-items: center; justify-content: space-between; padding: 14px 18px; background: var(--bg); border: 1px solid var(--border); border-radius: 12px;">
+          <span style="color: var(--text-secondary); font-size: 0.88rem;">Create Encrypted Backup</span>
+          <kbd style="background: rgba(255,255,255,0.08); border: 1px solid var(--border); border-radius: 6px; padding: 4px 10px; font-size: 0.82rem; font-family: monospace; color: #fff;">Ctrl + S</kbd>
+        </div>
+        <div style="display: flex; align-items: center; justify-content: space-between; padding: 14px 18px; background: var(--bg); border: 1px solid var(--border); border-radius: 12px;">
+          <span style="color: var(--text-secondary); font-size: 0.88rem;">Export PDF / CSV Statement</span>
+          <kbd style="background: rgba(255,255,255,0.08); border: 1px solid var(--border); border-radius: 6px; padding: 4px 10px; font-size: 0.82rem; font-family: monospace; color: #fff;">Ctrl + E</kbd>
+        </div>
+        <div style="display: flex; align-items: center; justify-content: space-between; padding: 14px 18px; background: var(--bg); border: 1px solid var(--border); border-radius: 12px;">
+          <span style="color: var(--text-secondary); font-size: 0.88rem;">Switch Accounts Carousel</span>
+          <kbd style="background: rgba(255,255,255,0.08); border: 1px solid var(--border); border-radius: 6px; padding: 4px 10px; font-size: 0.82rem; font-family: monospace; color: #fff;">Tab / Shift+Tab</kbd>
+        </div>
+        <div style="display: flex; align-items: center; justify-content: space-between; padding: 14px 18px; background: var(--bg); border: 1px solid var(--border); border-radius: 12px;">
+          <span style="color: var(--text-secondary); font-size: 0.88rem;">Close Dialogs &amp; Overlays</span>
+          <kbd style="background: rgba(255,255,255,0.08); border: 1px solid var(--border); border-radius: 6px; padding: 4px 10px; font-size: 0.82rem; font-family: monospace; color: #fff;">Esc</kbd>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Android Smartphone Native Experience Section -->
+  <section class="container" style="padding: 20px 20px 80px;">
+    <div class="section-header" style="text-align: center; margin-bottom: 48px;">
+      <div class="badge" style="margin-bottom: 12px; display: inline-flex; color: #10b981; background: rgba(16, 185, 129, 0.12); border-color: rgba(16, 185, 129, 0.28);">
+        <span class="badge-dot" style="background: #10b981;"></span>
+        <span>ANDROID NATIVE APPLICATION</span>
+      </div>
+      <h2 class="section-title">Pocket Sovereign Wealth Manager</h2>
+      <p class="section-desc">Real hardware captures from the Android APK. Zero tracking bloat, biometric encryption, offline transactions, and instant direct Wi-Fi sync.</p>
+    </div>
+
+    <div class="phone-showcase-grid">
+      <!-- Phone 1: Mobile Overview -->
+      <div class="phone-mockup-wrapper">
+        <div class="phone-mockup-card">
+          <div class="phone-mockup-screen">
+            <picture>
+              <source srcset="assets/preview_android_overview.webp" type="image/webp">
+              <img src="assets/preview_android_overview.png" alt="Nuvra Android Mobile Overview Screen - Real Hardware Screenshot" width="456" height="1024" loading="lazy" decoding="async">
+            </picture>
+          </div>
+        </div>
+        <div class="phone-caption-box">
+          <div class="phone-caption-title">
+            <span>Mobile Dashboard</span>
+            <span class="phone-badge-pill" style="color: #10b981; background: rgba(16, 185, 129, 0.12); border: 1px solid rgba(16, 185, 129, 0.25);">100% Offline</span>
+          </div>
+          <p class="phone-caption-desc">
+            Live total net worth tracking (&#8377;83,500.00), dynamic monthly savings ratio (96% saved), active accounts carousel, and 1-tap local Wi-Fi sync.
+          </p>
+        </div>
+      </div>
+
+      <!-- Phone 2: Mobile Ledger -->
+      <div class="phone-mockup-wrapper">
+        <div class="phone-mockup-card">
+          <div class="phone-mockup-screen">
+            <picture>
+              <source srcset="assets/preview_android_ledger.webp" type="image/webp">
+              <img src="assets/preview_android_ledger.png" alt="Nuvra Android Mobile Transaction Ledger Screen - Real Hardware Screenshot" width="456" height="1024" loading="lazy" decoding="async">
+            </picture>
+          </div>
+        </div>
+        <div class="phone-caption-box">
+          <div class="phone-caption-title">
+            <span>Touch-Optimized Ledger</span>
+            <span class="phone-badge-pill" style="color: #818cf8; background: rgba(99, 102, 241, 0.12); border: 1px solid rgba(99, 102, 241, 0.25);">Instant Filter</span>
+          </div>
+          <p class="phone-caption-desc">
+            Instant search notes and accounts, quick filter chips (Income, Expense, Transfers), and fast 1-tap transaction creation with the action button.
+          </p>
+        </div>
+      </div>
+
+      <!-- Phone 3: Mobile Portfolio -->
+      <div class="phone-mockup-wrapper">
+        <div class="phone-mockup-card">
+          <div class="phone-mockup-screen">
+            <picture>
+              <source srcset="assets/preview_android_portfolio.webp" type="image/webp">
+              <img src="assets/preview_android_portfolio.png" alt="Nuvra Android Mobile Portfolio and Vaults Screen - Real Hardware Screenshot" width="456" height="1024" loading="lazy" decoding="async">
+            </picture>
+          </div>
+        </div>
+        <div class="phone-caption-box">
+          <div class="phone-caption-title">
+            <span>Vaults &amp; Liabilities</span>
+            <span class="phone-badge-pill" style="color: #38bdf8; background: rgba(56, 189, 248, 0.12); border: 1px solid rgba(56, 189, 248, 0.25);">Segregated</span>
+          </div>
+          <p class="phone-caption-desc">
+            Segregated tracking of liquid bank reserves (&#8377;92,500.00), physical cash/wallet reserves (&#8377;6,000.00), and credit liabilities (&#8377;15,000.00).
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Download CTA -->
+    <div style="margin-top: 50px; text-align: center; background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 32px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 20px;">
+      <div style="text-align: left;">
+        <h3 style="font-size: 1.25rem; font-weight: 700; color: #fff; margin-bottom: 6px;">Ready to run Nuvra on your Android phone?</h3>
+        <p style="color: var(--text-secondary); font-size: 0.92rem; margin-bottom: 0;">Download the lightweight standalone APK (34.8 MB) or scan the direct install QR code.</p>
+      </div>
+      <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+        <a href="https://github.com/prabalshakya262-hue/Nuvra/releases/latest/download/Nuvra_arm64.apk" class="btn-hero-primary" download style="display: inline-flex;">
+          <svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor"><path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+          <span>Download ARM64 APK</span>
+        </a>
+        <a href="download.html" class="btn-hero-secondary" style="display: inline-flex;">
+          <span>View All Downloads &rarr;</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- Security CTA Banner -->
+  <div class="container">
+    <div class="security-banner">
+      <h3 class="security-title">Ready to Take Control of Your Financial Privacy?</h3>
+      <p class="security-desc">Download Nuvra today. Experience true bank-grade ledger security without giving away your personal financial details.</p>
+      <a href="download.html" class="btn-hero-primary" style="display: inline-flex; margin-top: 10px;">Get Nuvra Free v1.2.0</a>
+    </div>
+  </div>
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-content">
+      <p class="footer-copy">&copy; 2026 Nuvra. Offline-First Bank-Grade Financial Vault.</p>
+      <ul class="footer-links" aria-label="Footer navigation">
+        <li><a href="index.html" class="footer-link">Home</a></li>
+        <li><a href="download.html" class="footer-link">Downloads</a></li>
+        <li><a href="features.html" class="footer-link">Features</a></li>
+        <li><a href="preview.html" class="footer-link">UI Preview</a></li>
+        <li><a href="guide.html" class="footer-link">Installation</a></li>
+        <li><a href="release-notes.html" class="footer-link">Release Notes</a></li>
+        <li><a href="privacy.html" class="footer-link">Privacy Policy</a></li>
+        <li><a href="terms.html" class="footer-link">Terms of Service</a></li>
+        <li><a href="charter.html" class="footer-link">Compliance Charter</a></li>
+      </ul>
+
+      <!-- Public Business Details Grid -->
+      <div class="footer-business-details">
+        <div class="business-col">
+          <span class="business-title">Developer &amp; Legal Owner</span>
+          <span class="business-text"><strong>Prabal Shakya</strong></span>
+          <span class="business-text" style="color: var(--text-muted); font-size: 0.78rem;">Data Fiduciary &bull; Sole Proprietor</span>
+        </div>
+        <div class="business-col">
+          <span class="business-title">Governing Jurisdiction</span>
+          <span class="business-text">Republic of India</span>
+          <span class="business-text" style="color: var(--text-muted); font-size: 0.78rem;">Contract Act 1872 &bull; IT Act 2000</span>
+        </div>
+        <div class="business-col">
+          <span class="business-title">Grievance &amp; Official Inquiries</span>
+          <a href="mailto:prabalshakya262@gmail.com" class="business-link">prabalshakya262@gmail.com</a>
+          <span class="business-text" style="color: var(--text-muted); font-size: 0.75rem;">Response timeline: &lt; 48 hours</span>
+        </div>
+        <div class="business-col">
+          <span class="business-title">Statutory Compliance</span>
+          <span class="business-text">DPDP Act 2023 &bull; GDPR &bull; CCPA</span>
+          <span class="business-text" style="color: var(--text-muted); font-size: 0.78rem;">100% Offline Vault &bull; Non-Custodial</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- GDPR / ePrivacy Cookie Consent Banner -->
+  <div class="cookie-banner" id="cookieBanner" role="dialog" aria-live="polite" aria-label="Privacy and Cookie Consent">
+    <div class="cookie-content">
+      <div class="cookie-title">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color: #10b981;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        Zero Tracking &amp; Privacy First
+      </div>
+      <p class="cookie-text">
+        Nuvra does not use tracking, advertising, or profiling cookies. We only store strictly essential client preferences locally in your browser. Read our <a href="privacy.html" class="cookie-link">Privacy Policy</a> to learn more.
+      </p>
+    </div>
+    <div class="cookie-actions">
+      <button class="btn-cookie-essential" onclick="dismissCookieBanner('essential')">Essential Only</button>
+      <button class="btn-cookie-accept" onclick="dismissCookieBanner('all')">Accept Preferences</button>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="Back to Top">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="assets/qrcode.min.js"></script>
+  <script>
+    // Mobile Navigation Toggle & Close
+    function toggleMobileNav() {
+      const drawer = document.getElementById('mobileNavDrawer');
+      const toggle = document.getElementById('mobileNavToggle');
+      if (drawer && toggle) {
+        drawer.classList.toggle('open');
+        toggle.classList.toggle('open');
+        const isOpen = drawer.classList.contains('open');
+        toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      }
+    }
+
+    function closeMobileNav() {
+      const drawer = document.getElementById('mobileNavDrawer');
+      const toggle = document.getElementById('mobileNavToggle');
+      if (drawer && toggle) {
+        drawer.classList.remove('open');
+        toggle.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+    }
+
+    // Back to top scroll listener
+    window.addEventListener('scroll', () => {
+      const btn = document.getElementById('backToTop');
+      if (btn) {
+        if (window.scrollY > 350) {
+          btn.classList.add('visible');
+        } else {
+          btn.classList.remove('visible');
+        }
+      }
+    });
+
+    // 1-Click Copy Hash Helper
+    function copyHash(btn, hash) {
+      navigator.clipboard.writeText(hash).then(() => {
+        const originalText = btn.textContent;
+        btn.textContent = 'Copied! \u2713';
+        btn.classList.add('copied');
+        setTimeout(() => {
+          btn.textContent = originalText;
+          btn.classList.remove('copied');
+        }, 2000);
+      });
+    }
+
+    // FAQ Accordion Toggle
+    function toggleFaq(btn) {
+      const card = btn.closest('.faq-card');
+      if (card) {
+        card.classList.toggle('open');
+      }
+    }
+
+    // Cookie Banner Consent Check
+    function checkCookieConsent() {
+      const consent = localStorage.getItem('nuvra_cookie_consent');
+      if (!consent) {
+        setTimeout(() => {
+          const banner = document.getElementById('cookieBanner');
+          if (banner) banner.classList.add('visible');
+        }, 800);
+      }
+    }
+
+    function dismissCookieBanner(type) {
+      localStorage.setItem('nuvra_cookie_consent', type);
+      const banner = document.getElementById('cookieBanner');
+      if (banner) banner.classList.remove('visible');
+    }
+
+    window.addEventListener('DOMContentLoaded', checkCookieConsent);
+    
+    function switchShowcase(mode) {
+      const tabs = {
+        overview: document.getElementById('tabShowcaseOverview'),
+        ledger: document.getElementById('tabShowcaseLedger'),
+        portfolio: document.getElementById('tabShowcasePortfolio'),
+        video: document.getElementById('tabShowcaseVideo')
+      };
+      const frames = {
+        overview: document.getElementById('frameOverview'),
+        ledger: document.getElementById('frameLedger'),
+        portfolio: document.getElementById('framePortfolio')
+      };
+      const winUi = document.getElementById('showcaseUiWindow');
+      const winVideo = document.getElementById('showcaseVideoWindow');
+      const title = document.getElementById('showcaseWindowTitle');
+      const video = document.getElementById('walkthroughVideo');
+
+      Object.values(tabs).forEach(t => t && t.classList.remove('active'));
+
+      if (mode === 'video') {
+        if (tabs.video) tabs.video.classList.add('active');
+        if (winVideo) winVideo.style.display = 'block';
+        if (winUi) winUi.style.display = 'none';
+        if (video) video.play().catch(() => {});
+      } else {
+        if (tabs[mode]) tabs[mode].classList.add('active');
+        if (winVideo) winVideo.style.display = 'none';
+        if (winUi) winUi.style.display = 'block';
+        if (video) video.pause();
+
+        Object.keys(frames).forEach(k => {
+          if (frames[k]) frames[k].style.display = (k === mode) ? 'block' : 'none';
+        });
+
+        if (title) {
+          if (mode === 'overview') {
+            title.innerHTML = '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><span>Nuvra &mdash; Financial Overview (Offline Vault)</span>';
+          } else if (mode === 'ledger') {
+            title.innerHTML = '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg><span>Nuvra &mdash; Transaction Ledger (Double-Entry Engine)</span>';
+          } else if (mode === 'portfolio') {
+            title.innerHTML = '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg><span>Nuvra &mdash; Portfolio &amp; Liquid Reserves (Multi-Asset)</span>';
+          }
+        }
+      }
+    }
+
+  </script>
+  <!-- Full-Screen Screenshot Lightbox -->
+  <div class="lightbox-overlay" id="screenshotLightbox" role="dialog" aria-modal="true" aria-label="Screenshot viewer" hidden>
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close screenshot viewer">&times;</button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous screenshot">&#8249;</button>
+    <figure class="lightbox-figure">
+      <img src="" alt="" id="lightboxImg" class="lightbox-img">
+      <figcaption class="lightbox-caption" id="lightboxCaption"></figcaption>
+    </figure>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next screenshot">&#8250;</button>
+  </div>
+
+  <script>
+    // Full-screen screenshot lightbox
+    (function initLightbox() {
+      const overlay = document.getElementById('screenshotLightbox');
+      const imgEl = document.getElementById('lightboxImg');
+      const capEl = document.getElementById('lightboxCaption');
+      const btnClose = document.getElementById('lightboxClose');
+      const btnPrev = document.getElementById('lightboxPrev');
+      const btnNext = document.getElementById('lightboxNext');
+      if (!overlay || !imgEl) return;
+
+      const items = Array.from(document.querySelectorAll('.real-screenshot-frame img, .phone-mockup-screen img'));
+      if (!items.length) return;
+
+      let currentIndex = 0;
+      let lastFocused = null;
+
+      items.forEach((img, idx) => {
+        img.classList.add('lightbox-trigger');
+        img.setAttribute('tabindex', '0');
+        img.setAttribute('role', 'button');
+        img.setAttribute('aria-label', 'Zoom screenshot: ' + (img.alt || 'Nuvra preview'));
+        img.addEventListener('click', () => openAt(idx));
+        img.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openAt(idx);
+          }
+        });
+      });
+
+      function render(idx) {
+        currentIndex = (idx + items.length) % items.length;
+        const srcImg = items[currentIndex];
+        imgEl.src = srcImg.currentSrc || srcImg.src;
+        imgEl.alt = srcImg.alt || 'Nuvra screenshot';
+        capEl.textContent = (srcImg.alt || 'Nuvra screenshot') + ' (' + (currentIndex + 1) + ' / ' + items.length + ')';
+      }
+
+      function openAt(idx) {
+        lastFocused = document.activeElement;
+        render(idx);
+        overlay.hidden = false;
+        requestAnimationFrame(() => overlay.classList.add('open'));
+        document.body.style.overflow = 'hidden';
+        btnClose.focus();
+      }
+
+      function close() {
+        overlay.classList.remove('open');
+        overlay.hidden = true;
+        document.body.style.overflow = '';
+        if (lastFocused && typeof lastFocused.focus === 'function') lastFocused.focus();
+      }
+
+      btnClose.addEventListener('click', close);
+      btnPrev.addEventListener('click', (e) => { e.stopPropagation(); render(currentIndex - 1); });
+      btnNext.addEventListener('click', (e) => { e.stopPropagation(); render(currentIndex + 1); });
+      overlay.addEventListener('click', (e) => {
+        if (e.target === overlay) close();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (overlay.hidden) return;
+        if (e.key === 'Escape') close();
+        else if (e.key === 'ArrowLeft') render(currentIndex - 1);
+        else if (e.key === 'ArrowRight') render(currentIndex + 1);
+      });
+    })();
+  </script>
+</body>
+</html>

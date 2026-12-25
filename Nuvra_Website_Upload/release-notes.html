@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuvra v1.2.0 Release Notes & Checksums</title>
+  <meta name="description" content="Changelog, performance enhancements, Wi-Fi sync improvements, and official SHA-256 verification hashes for Nuvra v1.2.0 (Build 4).">
+  <meta name="author" content="Prabal Shakya">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#09090b">
+  <link rel="canonical" href="https://nuvra.pages.dev/release-notes.html">
+
+  <!-- Open Graph / Facebook / LinkedIn -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nuvra.pages.dev/release-notes.html">
+  <meta property="og:site_name" content="Nuvra">
+  <meta property="og:title" content="Nuvra v1.2.0 Release Notes & Checksums">
+  <meta property="og:description" content="Changelog, performance enhancements, Wi-Fi sync improvements, and official SHA-256 verification hashes for Nuvra v1.2.0 (Build 4).">
+  <meta property="og:image" content="https://nuvra.pages.dev/assets/og-preview.png?v=4">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Nuvra - Sovereign Wealth Vault for Windows and Android">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://nuvra.pages.dev/release-notes.html">
+  <meta name="twitter:title" content="Nuvra v1.2.0 Release Notes & Checksums">
+  <meta name="twitter:description" content="Changelog, performance enhancements, Wi-Fi sync improvements, and official SHA-256 verification hashes for Nuvra v1.2.0 (Build 4).">
+  <meta name="twitter:image" content="https://nuvra.pages.dev/assets/og-preview.png?v=4">
+
+  <!-- Complete Favicon Icons -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=4">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png?v=4">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png?v=4">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png?v=4">
+  <link rel="shortcut icon" href="assets/favicon.ico?v=4">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <div class="ambient-glow"></div>
+  <!-- Navigation Header -->
+  <header class="navbar" role="banner">
+    <div class="container nav-container">
+      <a href="index.html" class="brand" aria-label="Nuvra Homepage">
+        <picture>
+          <source srcset="assets/logo.webp?v=4" type="image/webp">
+          <img src="assets/logo.png?v=4" alt="Nuvra Vault Logo" class="brand-logo" width="36" height="36">
+        </picture>
+        <div class="brand-text">
+          <span class="brand-title">NUVRA</span>
+          <span class="brand-subtitle">OFFLINE VAULT</span>
+        </div>
+      </a>
+      <ul class="nav-links" role="navigation" aria-label="Main navigation">
+        <li><a href="index.html" class="nav-link ">Home</a></li>
+        <li><a href="download.html" class="nav-link ">Downloads</a></li>
+        <li><a href="features.html" class="nav-link ">Features</a></li>
+        <li><a href="preview.html" class="nav-link ">UI Preview</a></li>
+        <li><a href="guide.html" class="nav-link ">Installation</a></li>
+        <li><a href="release-notes.html" class="nav-link active">Release Notes</a></li>
+      </ul>
+      <a href="download.html" class="nav-cta" id="navCta">Download Free</a>
+      <button class="mobile-nav-toggle" id="mobileNavToggle" onclick="toggleMobileNav()" aria-label="Toggle Navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav-drawer" id="mobileNavDrawer" role="navigation" aria-label="Mobile navigation">
+    <a href="index.html" class="mobile-nav-item " onclick="closeMobileNav()">Home</a>
+    <a href="download.html" class="mobile-nav-item " onclick="closeMobileNav()">Downloads</a>
+    <a href="features.html" class="mobile-nav-item " onclick="closeMobileNav()">Features &amp; Security</a>
+    <a href="preview.html" class="mobile-nav-item " onclick="closeMobileNav()">UI Preview &amp; Video</a>
+    <a href="guide.html" class="mobile-nav-item " onclick="closeMobileNav()">Installation Guide</a>
+    <a href="release-notes.html" class="mobile-nav-item active" onclick="closeMobileNav()">Release Notes</a>
+    <a href="privacy.html" class="mobile-nav-item " onclick="closeMobileNav()">Privacy Policy</a>
+    <a href="terms.html" class="mobile-nav-item " onclick="closeMobileNav()">Terms of Service</a>
+    <a href="charter.html" class="mobile-nav-item " onclick="closeMobileNav()">Compliance Charter</a>
+    <a href="download.html" class="btn-hero-primary" style="margin-top: 8px; width: 100%; justify-content: center; font-size: 0.95rem; padding: 12px 20px;" onclick="closeMobileNav()">Download Free v1.2.0</a>
+  </div>
+  <main id="main">
+  <!-- Subpage Header -->
+  <section class="page-header">
+    <div class="container">
+      <div class="page-badge">VERSION HISTORY • NUVRA v1.2.0 (BUILD 4)</div>
+      <h1 class="page-title">Nuvra v1.2.0 Release Notes</h1>
+      <p class="page-subtitle">Bank-grade private vault, signed Android APKs, Scoped Storage SAF, natural desktop keyboard entry, and UX polish.</p>
+    </div>
+  </section>
+
+  <!-- Changelog & Highlights Section -->
+  <section class="container" style="padding-top: 10px; padding-bottom: 60px;">
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon emerald">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h3 class="feature-title">Android Security Hardening</h3>
+        <p class="feature-desc">Stripped all transitive development permissions (<code>android.permission.DUMP</code>). Implemented Scoped Storage SAF (<code>ACTION_CREATE_DOCUMENT</code>) with zero broad storage access requirements, and multi-scheme APK signing (v2 + v3).</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.401H10.949M0 12.6h9.75V22.1L0 20.699M10.949 12.6H24V24l-13.051-1.802"/></svg>
+        </div>
+        <h3 class="feature-title">Windows Pristine Packaging</h3>
+        <p class="feature-desc">Restored clean, standard Inno Setup installers and portable ZIP packages without untrusted self-signed certificates, preventing sandbox anomalies or false-positive behavioral warnings.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><line x1="6" y1="8" x2="6" y2="8"/><line x1="10" y1="8" x2="10" y2="8"/><line x1="14" y1="8" x2="14" y2="8"/><line x1="18" y1="8" x2="18" y2="8"/><line x1="6" y1="12" x2="6" y2="12"/><line x1="10" y1="12" x2="10" y2="12"/><line x1="14" y1="12" x2="14" y2="12"/><line x1="18" y1="12" x2="18" y2="12"/></svg>
+        </div>
+        <h3 class="feature-title">Natural Keyboard Navigation</h3>
+        <p class="feature-desc">Added immediate physical keyboard focus and text input for transaction amounts on desktop dialogs, natural left-to-right number entry with automatic <code>.00</code> formatting, and Enter key commitment.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon emerald">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+        </div>
+        <h3 class="feature-title">Digital Document PDF Export</h3>
+        <p class="feature-desc">Replaced hardware print spooler popups with true digital document export via native file-save picker on Windows and direct digital share sheet integration on Android.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+        </div>
+        <h3 class="feature-title">Mobile Ergonomics &amp; Polish</h3>
+        <p class="feature-desc">Contextual floating action button (hidden on Settings/Security, opens account creation on Portfolio), clean collapsible technical settings accordions, and 100px bottom clearance.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon emerald">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+        </div>
+        <h3 class="feature-title">Resilient Sync Architecture</h3>
+        <p class="feature-desc">Resolved type-cast edge cases with backward-compatible schemas, sanitized cloud sync payloads with defensive fallbacks, and hardened peer-to-peer Wi-Fi socket discovery.</p>
+      </div>
+    </div>
+
+    <!-- Official Release SHA-256 Table -->
+    <div style="margin-top: 50px;">
+      <div class="section-header" style="text-align: left; margin-bottom: 20px;">
+        <h2 class="section-title">Official Release Checksum Table</h2>
+        <p class="section-desc">All official release binaries are compiled directly from source and verified with cryptographic SHA-256 hashes.</p>
+      </div>
+      
+        <div class="checksum-table-wrapper">
+          <table class="checksum-table">
+            <thead>
+              <tr>
+                <th>File Name</th>
+                <th>Platform / Target</th>
+                <th>Size</th>
+                <th>SHA-256 Checksum</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Nuvra_Setup.exe</strong></td>
+                <td>Windows 10 / 11 (64-bit Installer)</td>
+                <td>15.1 MB</td>
+                <td><code>b5756dd5eaa81ee4a9b136242bbedf3bbe67f053ae76f307b05161d16942e475</code></td>
+                <td><button type="button" class="btn-copy-hash" onclick="copyHash(this, 'b5756dd5eaa81ee4a9b136242bbedf3bbe67f053ae76f307b05161d16942e475')">Copy</button></td>
+              </tr>
+              <tr>
+                <td><strong>Nuvra_Windows_Portable.zip</strong></td>
+                <td>Windows Standalone (USB / Zero-Install)</td>
+                <td>18.2 MB</td>
+                <td><code>bc4e6dc139319fc70763446613b8ca669787d6f9980a050c70841f9d72484c44</code></td>
+                <td><button type="button" class="btn-copy-hash" onclick="copyHash(this, 'bc4e6dc139319fc70763446613b8ca669787d6f9980a050c70841f9d72484c44')">Copy</button></td>
+              </tr>
+              <tr>
+                <td><strong>Nuvra_arm64.apk</strong></td>
+                <td>Android 64-bit ARM (98%+ Modern Devices)</td>
+                <td>34.8 MB</td>
+                <td><code>04f5d9ee1578843e7d90c633d3c5bca44499a5043b2a35c49fc629d9312a2bb4</code></td>
+                <td><button type="button" class="btn-copy-hash" onclick="copyHash(this, '04f5d9ee1578843e7d90c633d3c5bca44499a5043b2a35c49fc629d9312a2bb4')">Copy</button></td>
+              </tr>
+              <tr>
+                <td><strong>Nuvra_armv7.apk</strong></td>
+                <td>Android 32-bit ARM (Legacy &amp; Budget Devices)</td>
+                <td>30.5 MB</td>
+                <td><code>5ccb1c665740afab5370629baa830ebdb2b96b88a9b245dd106aeceb9752d2bb</code></td>
+                <td><button type="button" class="btn-copy-hash" onclick="copyHash(this, '5ccb1c665740afab5370629baa830ebdb2b96b88a9b245dd106aeceb9752d2bb')">Copy</button></td>
+              </tr>
+              <tr>
+                <td><strong>Nuvra_x86_64.apk</strong></td>
+                <td>Android x86_64 (Emulators &amp; ChromeOS)</td>
+                <td>38.1 MB</td>
+                <td><code>51b73e832c77825bc53128db15ec05e4e6a1740a6a1f710b367583ce0648bc93</code></td>
+                <td><button type="button" class="btn-copy-hash" onclick="copyHash(this, '51b73e832c77825bc53128db15ec05e4e6a1740a6a1f710b367583ce0648bc93')">Copy</button></td>
+              </tr>
+              <tr>
+                <td><strong>Nuvra.apk</strong></td>
+                <td>Android Universal APK (All Architectures)</td>
+                <td>96.4 MB</td>
+                <td><code>bd4a130196b751a1d93e225e8ca8213f835c0ee3bdab433515d3916fecb8fc14</code></td>
+                <td><button type="button" class="btn-copy-hash" onclick="copyHash(this, 'bd4a130196b751a1d93e225e8ca8213f835c0ee3bdab433515d3916fecb8fc14')">Copy</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+    </div>
+
+    <!-- How to Verify -->
+    <div class="guide-content" style="margin-top: 30px;">
+      <h3 style="font-size: 1.15rem; margin-bottom: 12px;">How to Verify Hashes on Your Machine</h3>
+      <p style="color: var(--text-secondary); margin-bottom: 10px;">On Windows (PowerShell):</p>
+      <code style="display: block; padding: 10px 14px; background: rgba(0,0,0,0.6); border-radius: 8px; margin-bottom: 16px;">certutil -hashfile Nuvra_Setup.exe SHA256</code>
+      <p style="color: var(--text-secondary); margin-bottom: 10px;">On Linux / macOS (Terminal):</p>
+      <code style="display: block; padding: 10px 14px; background: rgba(0,0,0,0.6); border-radius: 8px;">sha256sum Nuvra_arm64.apk</code>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- Security CTA Banner -->
+  <div class="container">
+    <div class="security-banner">
+      <h3 class="security-title">Ready to Take Control of Your Financial Privacy?</h3>
+      <p class="security-desc">Download Nuvra today. Experience true bank-grade ledger security without giving away your personal financial details.</p>
+      <a href="download.html" class="btn-hero-primary" style="display: inline-flex; margin-top: 10px;">Get Nuvra Free v1.2.0</a>
+    </div>
+  </div>
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-content">
+      <p class="footer-copy">&copy; 2026 Nuvra. Offline-First Bank-Grade Financial Vault.</p>
+      <ul class="footer-links" aria-label="Footer navigation">
+        <li><a href="index.html" class="footer-link">Home</a></li>
+        <li><a href="download.html" class="footer-link">Downloads</a></li>
+        <li><a href="features.html" class="footer-link">Features</a></li>
+        <li><a href="preview.html" class="footer-link">UI Preview</a></li>
+        <li><a href="guide.html" class="footer-link">Installation</a></li>
+        <li><a href="release-notes.html" class="footer-link">Release Notes</a></li>
+        <li><a href="privacy.html" class="footer-link">Privacy Policy</a></li>
+        <li><a href="terms.html" class="footer-link">Terms of Service</a></li>
+        <li><a href="charter.html" class="footer-link">Compliance Charter</a></li>
+      </ul>
+
+      <!-- Public Business Details Grid -->
+      <div class="footer-business-details">
+        <div class="business-col">
+          <span class="business-title">Developer &amp; Legal Owner</span>
+          <span class="business-text"><strong>Prabal Shakya</strong></span>
+          <span class="business-text" style="color: var(--text-muted); font-size: 0.78rem;">Data Fiduciary &bull; Sole Proprietor</span>
+        </div>
+        <div class="business-col">
+          <span class="business-title">Governing Jurisdiction</span>
+          <span class="business-text">Republic of India</span>
+          <span class="business-text" style="color: var(--text-muted); font-size: 0.78rem;">Contract Act 1872 &bull; IT Act 2000</span>
+        </div>
+        <div class="business-col">
+          <span class="business-title">Grievance &amp; Official Inquiries</span>
+          <a href="mailto:prabalshakya262@gmail.com" class="business-link">prabalshakya262@gmail.com</a>
+          <span class="business-text" style="color: var(--text-muted); font-size: 0.75rem;">Response timeline: &lt; 48 hours</span>
+        </div>
+        <div class="business-col">
+          <span class="business-title">Statutory Compliance</span>
+          <span class="business-text">DPDP Act 2023 &bull; GDPR &bull; CCPA</span>
+          <span class="business-text" style="color: var(--text-muted); font-size: 0.78rem;">100% Offline Vault &bull; Non-Custodial</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- GDPR / ePrivacy Cookie Consent Banner -->
+  <div class="cookie-banner" id="cookieBanner" role="dialog" aria-live="polite" aria-label="Privacy and Cookie Consent">
+    <div class="cookie-content">
+      <div class="cookie-title">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color: #10b981;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        Zero Tracking &amp; Privacy First
+      </div>
+      <p class="cookie-text">
+        Nuvra does not use tracking, advertising, or profiling cookies. We only store strictly essential client preferences locally in your browser. Read our <a href="privacy.html" class="cookie-link">Privacy Policy</a> to learn more.
+      </p>
+    </div>
+    <div class="cookie-actions">
+      <button class="btn-cookie-essential" onclick="dismissCookieBanner('essential')">Essential Only</button>
+      <button class="btn-cookie-accept" onclick="dismissCookieBanner('all')">Accept Preferences</button>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="Back to Top">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="assets/qrcode.min.js"></script>
+  <script>
+    // Mobile Navigation Toggle & Close
+    function toggleMobileNav() {
+      const drawer = document.getElementById('mobileNavDrawer');
+      const toggle = document.getElementById('mobileNavToggle');
+      if (drawer && toggle) {
+        drawer.classList.toggle('open');
+        toggle.classList.toggle('open');
+        const isOpen = drawer.classList.contains('open');
+        toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      }
+    }
+
+    function closeMobileNav() {
+      const drawer = document.getElementById('mobileNavDrawer');
+      const toggle = document.getElementById('mobileNavToggle');
+      if (drawer && toggle) {
+        drawer.classList.remove('open');
+        toggle.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+    }
+
+    // Back to top scroll listener
+    window.addEventListener('scroll', () => {
+      const btn = document.getElementById('backToTop');
+      if (btn) {
+        if (window.scrollY > 350) {
+          btn.classList.add('visible');
+        } else {
+          btn.classList.remove('visible');
+        }
+      }
+    });
+
+    // 1-Click Copy Hash Helper
+    function copyHash(btn, hash) {
+      navigator.clipboard.writeText(hash).then(() => {
+        const originalText = btn.textContent;
+        btn.textContent = 'Copied! \u2713';
+        btn.classList.add('copied');
+        setTimeout(() => {
+          btn.textContent = originalText;
+          btn.classList.remove('copied');
+        }, 2000);
+      }).catch(() => {
+        const ta = document.createElement('textarea');
+        ta.value = hash;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); btn.textContent = 'Copied!'; } catch (_) { btn.textContent = 'Copy manually'; }
+        document.body.removeChild(ta);
+        setTimeout(() => { btn.textContent = 'Copy'; }, 2000);
+      });
+    }
+
+    // FAQ Accordion Toggle
+    function toggleFaq(btn) {
+      const card = btn.closest('.faq-card');
+      if (card) {
+        card.classList.toggle('open');
+      }
+    }
+
+    // Cookie Banner Consent Check
+    function checkCookieConsent() {
+      const consent = localStorage.getItem('nuvra_cookie_consent');
+      if (!consent) {
+        setTimeout(() => {
+          const banner = document.getElementById('cookieBanner');
+          if (banner) banner.classList.add('visible');
+        }, 800);
+      }
+    }
+
+    function dismissCookieBanner(type) {
+      localStorage.setItem('nuvra_cookie_consent', type);
+      const banner = document.getElementById('cookieBanner');
+      if (banner) banner.classList.remove('visible');
+    }
+
+    window.addEventListener('DOMContentLoaded', checkCookieConsent);
+    
+  </script>
+  <script src="assets/release-sync.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "version": "1.2.0",
+  "build_number": 4,
+  "release_date": "2027-01-01",
+  "title": "Nuvra v1.2.0 — Private Offline-First Personal Finance",
+  "notes": "• Full rebrand from Finflow to Nuvra\n• Real SQLCipher AES-256 local database encryption on Windows & Android\n• Automatic safe migration from legacy Finflow vaults\n• Redesigned 2-tab Wi-Fi Sync (Share & Connect) with X25519 encryption & auto-sync\n• Hardened E2EE Cloud Sync v2 & DPDP Act 2023 aligned legal docs\n• Android Block Screenshots toggle (ON by default) & improved modal feedback\n• Paste Alert parsing, Bank Statement import, Budgets, Forecast & Group Split",
+  "mandatory": false,
+  "download_urls": {
+    "windows_setup": "https://github.com/prabalshakya262-hue/Nuvra/releases/latest/download/Nuvra_Setup.exe",
+    "windows_portable": "https://github.com/prabalshakya262-hue/Nuvra/releases/latest/download/Nuvra_Windows_Portable.zip",
+    "android_arm64": "https://github.com/prabalshakya262-hue/Nuvra/releases/latest/download/Nuvra_arm64.apk",
+    "android_armv7": "https://github.com/prabalshakya262-hue/Nuvra/releases/latest/download/Nuvra_armv7.apk",
+    "android_x86_64": "https://github.com/prabalshakya262-hue/Nuvra/releases/latest/download/Nuvra_x86_64.apk",
+    "android_universal": "https://github.com/prabalshakya262-hue/Nuvra/releases/latest/download/Nuvra.apk"
+  },
+  "checksums": {
+    "Nuvra_Setup.exe": "b5756dd5eaa81ee4a9b136242bbedf3bbe67f053ae76f307b05161d16942e475",
+    "Nuvra_Windows_Portable.zip": "bc4e6dc139319fc70763446613b8ca669787d6f9980a050c70841f9d72484c44",
+    "Nuvra_arm64.apk": "04f5d9ee1578843e7d90c633d3c5bca44499a5043b2a35c49fc629d9312a2bb4",
+    "Nuvra_armv7.apk": "5ccb1c665740afab5370629baa830ebdb2b96b88a9b245dd106aeceb9752d2bb",
+    "Nuvra_x86_64.apk": "51b73e832c77825bc53128db15ec05e4e6a1740a6a1f710b367583ce0648bc93",
+    "Nuvra.apk": "bd4a130196b751a1d93e225e8ca8213f835c0ee3bdab433515d3916fecb8fc14"
+  }
+}

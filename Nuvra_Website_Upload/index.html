@@ -8,15 +8,15 @@
   <meta name="author" content="Prabal Shakya">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#09090b">
-  <link rel="canonical" href="https://nuvra.pages.dev/">
+  <link rel="canonical" href="https://nuvra-9c0.pages.dev/">
 
   <!-- Open Graph / Facebook / LinkedIn -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://nuvra.pages.dev/">
+  <meta property="og:url" content="https://nuvra-9c0.pages.dev/">
   <meta property="og:site_name" content="Nuvra">
   <meta property="og:title" content="Nuvra - 100% Offline Bank-Grade Personal Wealth Vault | Windows & Android">
   <meta property="og:description" content="Bank-grade double-entry ledger, multi-asset net worth tracking, direct peer-to-peer Wi-Fi sync, and encrypted backup. 100% offline with zero cloud tracking.">
-  <meta property="og:image" content="https://nuvra.pages.dev/assets/og-preview.png?v=4">
+  <meta property="og:image" content="https://nuvra-9c0.pages.dev/assets/og-preview.png?v=4">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:type" content="image/png">
@@ -24,10 +24,10 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:url" content="https://nuvra.pages.dev/">
+  <meta name="twitter:url" content="https://nuvra-9c0.pages.dev/">
   <meta name="twitter:title" content="Nuvra - 100% Offline Bank-Grade Personal Wealth Vault | Windows & Android">
   <meta name="twitter:description" content="Bank-grade double-entry ledger, multi-asset net worth tracking, direct peer-to-peer Wi-Fi sync, and encrypted backup. 100% offline with zero cloud tracking.">
-  <meta name="twitter:image" content="https://nuvra.pages.dev/assets/og-preview.png?v=4">
+  <meta name="twitter:image" content="https://nuvra-9c0.pages.dev/assets/og-preview.png?v=4">
 
   <!-- Complete Favicon Icons -->
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=4">
@@ -37,6 +37,100 @@
   <link rel="shortcut icon" href="assets/favicon.ico?v=4">
 
   <link rel="stylesheet" href="styles.css">
+
+  <!-- Structured Data (JSON-LD) for Google Search -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://nuvra-9c0.pages.dev/#website",
+        "url": "https://nuvra-9c0.pages.dev/",
+        "name": "Nuvra",
+        "alternateName": "Nuvra Offline Vault",
+        "description": "Free, 100% offline-first personal finance and account manager for Windows and Android with SQLCipher AES-256 encryption."
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://nuvra-9c0.pages.dev/#app",
+        "name": "Nuvra",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Windows 10, Windows 11, Android 8.0+",
+        "softwareVersion": "1.2.0",
+        "releaseNotes": "https://nuvra-9c0.pages.dev/release-notes.html",
+        "downloadUrl": "https://nuvra-9c0.pages.dev/download.html",
+        "url": "https://nuvra-9c0.pages.dev/",
+        "image": "https://nuvra-9c0.pages.dev/assets/og-preview.png?v=4",
+        "description": "Bank-grade double-entry personal ledger, multi-asset net worth tracking, direct local Wi-Fi P2P sync, and encrypted offline backup with zero cloud tracking or ads.",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "INR"
+        },
+        "author": {
+          "@type": "Person",
+          "name": "Prabal Shakya"
+        },
+        "featureList": [
+          "100% offline-first SQLCipher AES-256 encrypted local database",
+          "Direct local Wi-Fi P2P sync with X25519 end-to-end encryption",
+          "Optional zero-knowledge AES-256-GCM cloud sync",
+          "Cash flow forecast, budgets, subscription radar, and group split",
+          "On-device bank statement import and PDF statement export",
+          "PIN and biometric app lock with zero ads and zero tracking"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://nuvra-9c0.pages.dev/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is Nuvra really free — and do you ever see my transactions?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes — Nuvra is free to download with zero ads, zero tracking SDKs, and no bank-credential scraping. All ledgers live inside a local SQLCipher (AES-256) encrypted database on your own device. If you opt in to Cloud Sync, your data is encrypted client-side before it ever leaves your phone or PC, so the server only stores unreadable ciphertext."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens if I lose my phone or PC?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can keep encrypted offline snapshot backups (.finvault) on a USB drive or secondary device, pair devices over Direct Local Wi-Fi P2P Sync, or enable optional zero-knowledge Cloud Sync. Your Recovery Kit lets you unlock your encrypted backup on a new device without giving anyone else access to your key."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why do Windows SmartScreen or Android Play Protect warn during install?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Independent direct-distributed apps show a generic reputation warning until they build download history or carry an expensive enterprise code-signing certificate. Always download strictly from the official GitHub Releases page linked on this site and verify the file's SHA-256 checksum before installing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I migrate from Finflow or import bank statements?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. When upgrading from legacy Finflow (Documents/Finflow), Nuvra migrates your vault into Documents/Nuvra without deleting the original folder so you can verify your records safely. You can also import bank statement PDFs/text directly on-device with automatic duplicate detection."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it work without internet and sync between Windows and Android?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Completely. Every feature — dashboard, ledger, budgets, PDF statements, and encrypted backups — works 100% offline. To sync between your laptop and phone with zero cloud involved, open Wi-Fi Sync on both devices on the same local network and pair with the 6-digit PIN or pairing code."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <a href="#main" class="skip-link">Skip to main content</a>
@@ -145,7 +239,7 @@
         </button>
         <button type="button" class="showcase-tab" id="tabShowcaseVideo" onclick="switchShowcase('video')">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8" fill="currentColor"/></svg>
-          <span>Video Walkthrough (60 FPS)</span>
+          <span>Video Walkthrough (HD)</span>
         </button>
       </div>
 
@@ -153,7 +247,7 @@
       <div class="video-window-mockup" id="showcaseVideoWindow" style="display: none;">
         <div class="video-container">
           <video controls preload="metadata" poster="assets/preview_overview.png" class="showcase-video" id="walkthroughVideo">
-            <source src="assets/Finflow_App_Walkthrough.mp4" type="video/mp4">
+            <source src="assets/Nuvra_App_Walkthrough.mp4" type="video/mp4">
             Your browser does not support the video tag.
           </video>
         </div>
@@ -209,15 +303,15 @@
   <section class="trust-bar-section" id="trust">
     <div class="container">
       <div class="trust-bar-grid">
-        <div class="trust-card">
+        <a href="https://www.virustotal.com/gui/file/afe375976712793a42f93853a3bf57ed11c4e1d9c699896b0f319216fd07115f" target="_blank" rel="noopener noreferrer" class="trust-card link">
           <div class="trust-icon-box green">
             <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
           </div>
           <div>
-            <div class="trust-title">VirusTotal 100% Clean</div>
-            <div class="trust-desc">0/72 Security Engines Flagged Clean • Zero Malicious Signatures</div>
+            <div class="trust-title">Verify on VirusTotal &rarr;</div>
+            <div class="trust-desc">Inspect the official Nuvra_Setup.exe SHA-256 scan report directly</div>
           </div>
-        </div>
+        </a>
 
         <div class="trust-card">
           <div class="trust-icon-box indigo">
@@ -355,8 +449,8 @@
           <div class="smart-os-content">
             <div class="smart-os-info">
               <h3 class="smart-os-title">Download Nuvra for Android</h3>
-              <p class="smart-os-desc">Recommended 64-bit ARM APK. Lightweight (34 MB), biometric-secured, zero cloud dependencies, and instant local Wi-Fi sync with your PC.</p>
-              <div class="smart-os-meta">Version 1.2.0 &bull; 34.8 MB &bull; Android 8.0+ (ARM64)</div>
+              <p class="smart-os-desc">Recommended 64-bit ARM APK. Lightweight (35 MB), biometric-secured, zero cloud dependencies, and instant local Wi-Fi sync with your PC.</p>
+              <div class="smart-os-meta">Version 1.2.0 &bull; 35.0 MB &bull; Android 8.0+ (ARM64)</div>
             </div>
             <div class="smart-os-actions">
               <a href="https://github.com/prabalshakya262-hue/Nuvra/releases/latest/download/Nuvra_arm64.apk" class="btn-hero-primary" download>
@@ -364,7 +458,7 @@
                 <span>Download ARM64 APK</span>
               </a>
               <a href="https://github.com/prabalshakya262-hue/Nuvra/releases/latest/download/Nuvra.apk" class="btn-hero-secondary" download>
-                <span>Universal APK (96.4 MB)</span>
+                <span>Universal APK (97.0 MB)</span>
               </a>
             </div>
           </div>
@@ -421,14 +515,14 @@
               <a href="https://github.com/prabalshakya262-hue/Nuvra/releases/latest/download/Nuvra_arm64.apk" class="btn-download-action primary" download>
                 <div class="btn-download-text">
                   <span class="btn-main-label">ARM64 APK (Split)</span>
-                  <span class="btn-sub-label">34.8 MB &bull; 99% Modern Phones</span>
+                  <span class="btn-sub-label">35.0 MB &bull; 99% Modern Phones</span>
                 </div>
                 <svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor"><path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
               </a>
               <a href="https://github.com/prabalshakya262-hue/Nuvra/releases/latest/download/Nuvra.apk" class="btn-download-action secondary" download>
                 <div class="btn-download-text">
                   <span class="btn-main-label">Universal APK</span>
-                  <span class="btn-sub-label">96.4 MB &bull; Contains All ABIs</span>
+                  <span class="btn-sub-label">97.0 MB &bull; Contains All ABIs</span>
                 </div>
                 <svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor"><path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
               </a>
@@ -459,13 +553,13 @@
                 <a href="https://github.com/prabalshakya262-hue/Nuvra/releases/latest/download/Nuvra_armv7.apk" class="btn-download-action secondary" style="flex: 1;" download>
                   <div class="btn-download-text">
                     <span class="btn-main-label">ARMv7 APK</span>
-                    <span class="btn-sub-label">30.5 MB</span>
+                    <span class="btn-sub-label">30.7 MB</span>
                   </div>
                 </a>
                 <a href="https://github.com/prabalshakya262-hue/Nuvra/releases/latest/download/Nuvra_x86_64.apk" class="btn-download-action secondary" style="flex: 1;" download>
                   <div class="btn-download-text">
                     <span class="btn-main-label">x86_64 APK</span>
-                    <span class="btn-sub-label">38.1 MB</span>
+                    <span class="btn-sub-label">38.3 MB</span>
                   </div>
                 </a>
               </div>
@@ -612,7 +706,7 @@
   <!-- Footer -->
   <footer class="footer" role="contentinfo">
     <div class="container footer-content">
-      <p class="footer-copy">&copy; 2026 Nuvra. Offline-First Bank-Grade Financial Vault.</p>
+      <p class="footer-copy">&copy; 2027 Nuvra. Offline-First Bank-Grade Financial Vault.</p>
       <ul class="footer-links" aria-label="Footer navigation">
         <li><a href="index.html" class="footer-link">Home</a></li>
         <li><a href="download.html" class="footer-link">Downloads</a></li>
@@ -803,8 +897,11 @@
       if (/android/i.test(ua)) {
         if (winCard) winCard.style.display = 'none';
         if (androidCard) androidCard.style.display = 'block';
-      } else {
+      } else if (/windows/i.test(ua)) {
         if (winCard) winCard.style.display = 'block';
+        if (androidCard) androidCard.style.display = 'none';
+      } else {
+        if (winCard) winCard.style.display = 'none';
         if (androidCard) androidCard.style.display = 'none';
       }
     }
@@ -879,5 +976,6 @@
     })();
 
   </script>
+<script src="assets/release-sync.js" defer></script>
 </body>
 </html>

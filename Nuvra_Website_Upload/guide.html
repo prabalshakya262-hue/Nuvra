@@ -116,7 +116,7 @@
               <span class="step-number">2</span>
               <div>
                 <h4 class="step-title">Verified Clean Execution</h4>
-                <p class="step-desc">Double-click <code>Nuvra_Setup.exe</code> to install. Because Nuvra is independent software, Windows SmartScreen may check newly published binaries. Click <em>More info</em> &rarr; <em>Run anyway</em>. You can check its SHA-256 hash anytime on <a href="https://www.virustotal.com/gui/file/afe375976712793a42f93853a3bf57ed11c4e1d9c699896b0f319216fd07115f" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">VirusTotal</a>.</p>
+                <p class="step-desc">Double-click <code>Nuvra_Setup.exe</code> to install. Because Nuvra is independent software, Windows SmartScreen may check newly published binaries. Click <em>More info</em> &rarr; <em>Run anyway</em>. You can inspect the official multi-engine scan reports anytime on <a href="https://virusscan.jotti.org/en-US/filescanjob/98cm23705u,rclflxnboc,c3lv5yfn8l,ibjq3ubwfj,ppxoslfjuu" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">Jotti's Malware Scan</a>.</p>
               </div>
             </li>
             <li class="step-item">
@@ -449,15 +449,5 @@
     
   </script>
 <script src="assets/release-sync.js" defer></script>
-    <script>
-      function switchTab(tab) {
-        document.querySelectorAll('.tab-btn').forEach(btn => {
-          btn.classList.toggle('active', btn.getAttribute('onclick')?.includes("'" + tab + "'"));
-        });
-        document.querySelectorAll('.guide-panel').forEach(panel => {
-          panel.classList.toggle('active', panel.id === 'tab-' + tab);
-        });
-      }
-    </script>
 </body>
 </html>

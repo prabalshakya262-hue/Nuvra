@@ -41,12 +41,10 @@
       el.textContent = el.textContent.replace(/Version\s+\d+\.\d+\.\d+/i, 'Version ' + version);
     });
 
-    document.querySelectorAll('.mobile-nav-drawer .btn-hero-primary, .hero-cta-group .btn-hero-primary, .security-banner .btn-hero-primary').forEach(function (el) {
-      el.childNodes.forEach(function (node) {
-        if (node.nodeType === 3 && /v\d+\.\d+\.\d+/i.test(node.nodeValue)) {
-          node.nodeValue = node.nodeValue.replace(/v\d+\.\d+\.\d+/i, 'v' + version);
-        }
-      });
+    document.querySelectorAll('.mobile-nav-drawer .btn-hero-primary').forEach(function (el) {
+      if (/v\d+\.\d+\.\d+/i.test(el.textContent)) {
+        el.textContent = el.textContent.replace(/v\d+\.\d+\.\d+/i, 'v' + version);
+      }
     });
 
     var assets = Array.isArray(rel.assets) ? rel.assets : [];
@@ -54,14 +52,6 @@
     assets.forEach(function (a) {
       if (a && a.name) byName[String(a.name).toLowerCase()] = a;
     });
-
-    var setupAsset = byName['nuvra_setup.exe'];
-    var setupSha = setupAsset ? extractSha256(setupAsset) : null;
-    if (setupSha) {
-      document.querySelectorAll('a[href*="virustotal.com/gui/file/"]').forEach(function (a) {
-        a.setAttribute('href', 'https://www.virustotal.com/gui/file/' + setupSha);
-      });
-    }
 
     document.querySelectorAll('.checksum-table tbody tr').forEach(function (row) {
       var nameEl = row.querySelector('td:nth-child(1) strong');

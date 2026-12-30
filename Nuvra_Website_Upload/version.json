@@ -14,11 +14,11 @@
     "android_universal": "https://github.com/prabalshakya262-hue/Nuvra/releases/latest/download/Nuvra.apk"
   },
   "checksums": {
-    "Nuvra_Setup.exe": "e29023af7eddd8944d3643a66d1f131e8c1cd12cf6220837786112cb5de80488",
-    "Nuvra_Windows_Portable.zip": "10f7abc0b7dfb96c440f84ce61aef2bbc05c80d998d20edfc59c573b5b07705f",
-    "Nuvra_arm64.apk": "a3350dfce4791df9a0e4795c63b9fe13f1ee5dec9c4949dd31d033d134d935b9",
-    "Nuvra_armv7.apk": "9754b8916f7e4db82af4d9b7e2fdaad63de316610d514fd1eba35ee925aeca6f",
-    "Nuvra_x86_64.apk": "3c0eafb776d3dd72013d8232de3c54108f9df460d6af4e9bce2b55e833f86a65",
-    "Nuvra.apk": "e71d195161d651e44308654a84842cc1f8bda5a8dcf4516f525dcb7177b59405"
+    "Nuvra_Setup.exe": "27eaefad59f22e2dd7ef7f7f4905dec0d37533ef81b166c3077001e3117e4bc3",
+    "Nuvra_Windows_Portable.zip": "ca02011ee316d36a1bb56d198a58dc921e699e49d195bfd717eed3964954cfae",
+    "Nuvra_arm64.apk": "3f14b0dc2b57ad2197bdb2315397558065690582b09f686abca622e9e90b13ed",
+    "Nuvra_armv7.apk": "ca9cb7d3962cb8f1f77aa2a7c44bcf9a8f72dc1d5d85ce85277f9641060e1ab5",
+    "Nuvra_x86_64.apk": "c827a4243fcb764887a7b1ef04a87f68a24627fba1a146b7134b6c593f8b6267",
+    "Nuvra.apk": "ad259e419d3ddc7c39094dc1680a2c516fb51b7bd4aa60af6d4db7a40d1d9bfe"
   }
 }
